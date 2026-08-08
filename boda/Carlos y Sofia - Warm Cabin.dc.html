@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet data-dc-atomics><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Bitter:wght@600;700&family=Nunito+Sans:opsz,wght@6..12,300;6..12,400;6..12,500;6..12,600;6..12,700&display=swap" rel="stylesheet"><style>
+*{box-sizing:border-box}
+.wc{--bg:#F0E2CC;--bg2:#EADFC6;--panel:#FBF5EA;--ink:#33230F;--ink2:#8A7154;--rust:#B5622E;--wood:#5C3A1F;--line:rgba(58,42,28,.18);--navbg:rgba(240,226,204,.9);background:
+radial-gradient(ellipse 1000px 560px at 14% -8%,rgba(210,130,60,.24),transparent 60%),
+radial-gradient(ellipse 800px 560px at 104% 24%,rgba(92,58,31,.20),transparent 60%),
+radial-gradient(ellipse 700px 500px at 50% 110%,rgba(181,98,46,.16),transparent 60%),
+repeating-linear-gradient(178deg,rgba(92,58,31,.05) 0px,rgba(92,58,31,.05) 2px,transparent 2px,transparent 7px),
+var(--bg);
+color:var(--ink);font-family:'Nunito Sans',sans-serif;font-weight:400;line-height:1.7;min-height:100vh;overflow-x:hidden;padding-top:96px}
+.grain{height:34px;background:repeating-linear-gradient(90deg,rgba(92,58,31,.14) 0px,rgba(92,58,31,.14) 2px,transparent 2px,transparent 26px),linear-gradient(180deg,rgba(92,58,31,.10),transparent);opacity:.7}
+.ys{font-family:'Yeseva One',serif}
+.over{font-family:'Nunito Sans',sans-serif;font-weight:700;letter-spacing:.28em;text-transform:uppercase;font-size:11px;color:var(--rust)}
+.wrap{max-width:1160px;margin:0 auto;padding:0 40px}
+.nav{position:fixed;top:0;left:0;right:0;z-index:40;padding-top:16px}
+.navin{height:70px;display:flex;align-items:center;justify-content:space-between}
+.nav .navin{background:var(--navbg);backdrop-filter:blur(10px);border:1px solid var(--line);box-shadow:0 16px 36px -16px rgba(58,42,28,.32);border-radius:24px;padding:0 30px}
+.brand{font-family:'Yeseva One',serif;font-size:23px;color:var(--wood);cursor:pointer;background:none;border:none}
+.navlinks{display:flex;gap:6px}
+.nlk{font-family:'Nunito Sans',sans-serif;font-weight:600;font-size:13px;color:var(--ink2);cursor:pointer;background:none;border:none;padding:10px 16px;border-radius:999px;transition:.25s}
+.nlk:hover{color:var(--ink)}
+.nlk.on{background:var(--wood);color:var(--panel)}
+.backsel{font-family:'Nunito Sans',sans-serif;font-weight:600;font-size:12.5px;color:var(--ink2);text-decoration:none;border:1px solid var(--line);padding:9px 16px;border-radius:999px;white-space:nowrap;display:inline-flex;align-items:center;gap:7px;transition:.2s}
+.backsel:hover{border-color:var(--rust);color:var(--rust)}
+.btn{display:inline-flex;align-items:center;gap:12px;font-family:'Nunito Sans',sans-serif;font-weight:700;font-size:14.5px;padding:16px 30px;background:linear-gradient(180deg,var(--rust),#9E5024);color:#FCF3E7;border:none;border-radius:16px;cursor:pointer;box-shadow:0 10px 22px -8px rgba(107,66,38,.5),inset 0 1px 0 rgba(255,255,255,.22);transition:.25s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 26px -8px rgba(107,66,38,.6),inset 0 1px 0 rgba(255,255,255,.25)}
+.btn.ghost{background:var(--panel);color:var(--ink);box-shadow:0 4px 14px rgba(58,42,28,.08);border:1px solid var(--line)}
+.hero{padding:66px 0 0}
+.herogrid{display:grid;grid-template-columns:1.08fr .92fr;gap:56px;align-items:center}
+.hello{display:inline-flex;align-items:center;gap:9px;background:var(--panel);color:var(--rust);font-weight:700;font-size:12.5px;padding:9px 17px;border-radius:999px;box-shadow:0 4px 14px rgba(58,42,28,.08)}
+.hh{font-family:'Yeseva One',serif;font-size:clamp(46px,6.6vw,84px);line-height:1.02;margin:22px 0 0;color:var(--wood)}
+.hh em{font-style:normal;color:var(--rust)}
+.lede{font-size:17.5px;color:var(--ink2);max-width:38ch;margin:24px 0 30px;line-height:1.65}
+.herocta{display:flex;gap:12px;flex-wrap:wrap}
+.frame{position:relative;border-radius:26px;padding:16px;background:linear-gradient(168deg,#B5622E,#7A4321 55%,#5C3A1F);box-shadow:0 30px 60px -18px rgba(58,42,28,.45),inset 0 2px 0 rgba(255,255,255,.16)}
+.frameimg{position:relative;aspect-ratio:4/4.6;border-radius:14px;background-size:cover;background-position:center;filter:sepia(.3) saturate(1.15) brightness(.94) contrast(1.05);box-shadow:inset 0 0 0 1px rgba(0,0,0,.18)}
+.cdlabel{font-family:'Nunito Sans',sans-serif;font-weight:700;letter-spacing:.2em;text-transform:uppercase;font-size:10.5px;color:var(--rust);margin-top:34px}
+.countdown{display:flex;gap:12px;margin-top:14px}
+.cditem{flex:1;text-align:center;background:linear-gradient(168deg,var(--panel),#F0E4CE);border-radius:18px;padding:12px 6px;box-shadow:0 10px 22px -8px rgba(58,42,28,.3),inset 0 1px 0 rgba(255,255,255,.6),inset 0 0 0 1px rgba(92,58,31,.1);min-width:64px}
+.cditem b{display:block;font-family:'Yeseva One',serif;font-size:74px;color:var(--wood);line-height:1}
+.cditem span{display:block;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink2);margin-top:6px;font-weight:600}
+.sec{padding:76px 0}
+.sechead{text-align:center;max-width:640px;margin:0 auto 42px}
+.sechead h2{font-family:'Yeseva One',serif;font-size:clamp(34px,4.6vw,54px);margin:14px 0 0;color:var(--wood)}
+.sechead p{color:var(--ink2);margin:16px auto 0;max-width:46ch}
+.dropp{font-family:'Nunito Sans',sans-serif;font-weight:500;font-size:19px;line-height:1.75;color:var(--ink);max-width:58ch;margin:0 auto;text-align:center}
+.dropp:first-letter{font-family:'Yeseva One',serif;font-size:58px;float:left;line-height:.82;padding:5px 12px 0 0;color:var(--rust)}
+.trip{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:36px}
+.tripc{aspect-ratio:3/4;background-size:cover;background-position:center;border-radius:22px;filter:sepia(.3) saturate(1.15) brightness(.93);box-shadow:0 16px 34px -14px rgba(58,42,28,.36),inset 0 0 0 4px rgba(255,255,255,.7)}
+.tripc.mid{transform:translateY(-22px)}
+.tl{max-width:900px;margin:0 auto;display:flex;flex-direction:column;gap:16px}
+.tlrow{display:grid;grid-template-columns:150px 1fr;gap:30px;align-items:center;background:linear-gradient(168deg,var(--panel),#F1E5CE);border-radius:20px;padding:24px;box-shadow:0 10px 26px -14px rgba(58,42,28,.28),inset 0 0 0 1px rgba(92,58,31,.08)}
+.tlimg{aspect-ratio:1;border-radius:18px;background-size:cover;background-position:center;filter:sepia(.28) saturate(1.1) brightness(.95)}
+.tlyear{font-family:'Yeseva One',serif;font-size:26px;color:var(--rust)}
+.tlt{font-family:'Yeseva One',serif;font-size:21px;margin:8px 0 8px;color:var(--wood)}
+.tltx{color:var(--ink2);font-size:14.5px}
+.itin{max-width:720px;margin:0 auto;display:flex;flex-direction:column;gap:8px}
+.itrow{display:grid;grid-template-columns:100px 1fr auto;gap:22px;align-items:center;background:linear-gradient(168deg,var(--panel),#F1E5CE);border-radius:16px;padding:18px 22px;box-shadow:0 8px 20px -12px rgba(58,42,28,.24),inset 0 0 0 1px rgba(92,58,31,.08)}
+.ittime{font-family:'Yeseva One',serif;font-size:24px;color:var(--rust)}
+.itname{font-family:'Yeseva One',serif;font-size:18px;color:var(--wood)}
+.itd{color:var(--ink2);font-size:13.5px;margin-top:3px}
+.itplace{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink2);text-align:right;font-weight:700}
+.venues{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:36px}
+.ven{background:linear-gradient(168deg,var(--panel),#F1E5CE);border-radius:20px;overflow:hidden;box-shadow:0 10px 26px -14px rgba(58,42,28,.26),inset 0 0 0 1px rgba(92,58,31,.08)}
+.venimg{aspect-ratio:4/3;background-size:cover;background-position:center;filter:sepia(.25) saturate(1.05) brightness(.95)}
+.venb{padding:24px 24px 28px}
+.venk{font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:10px;color:var(--rust)}
+.vent{font-family:'Yeseva One',serif;font-size:22px;margin:10px 0 10px;color:var(--wood)}
+.venl{color:var(--ink2);font-size:13.5px;line-height:1.6}
+.infogrid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:920px;margin:36px auto 0}
+.infoc{background:linear-gradient(168deg,var(--panel),#F1E5CE);border-radius:18px;padding:24px;text-align:center;box-shadow:0 8px 20px -12px rgba(58,42,28,.24),inset 0 0 0 1px rgba(92,58,31,.08)}
+.infoc .ys{display:block;font-size:19px;margin:10px 0 8px;color:var(--wood)}
+.infoc p{color:var(--ink2);font-size:13.5px}
+.rsvp{display:grid;grid-template-columns:.94fr 1.06fr;background:var(--panel);border-radius:30px;overflow:hidden;box-shadow:0 24px 50px -20px rgba(58,42,28,.28)}
+.rsvpimg{background-size:cover;background-position:center;min-height:540px;filter:sepia(.25) saturate(1.1) brightness(.95)}
+.rsvpf{padding:48px 46px}
+.field{margin-bottom:20px}
+.field label{display:block;font-weight:700;font-size:12px;color:var(--ink2);margin-bottom:8px}
+.field input,.field textarea,.field select{width:100%;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:13px 15px;font-family:'Nunito Sans',sans-serif;font-size:15px;color:var(--ink);outline:none;transition:.2s}
+.field input:focus,.field textarea:focus,.field select:focus{border-color:var(--rust)}
+.field textarea{resize:none;min-height:62px}
+.seg{display:flex;gap:10px}
+.segb{flex:1;text-align:center;padding:13px;border:1px solid var(--line);border-radius:14px;font-weight:700;font-size:13.5px;color:var(--ink2);cursor:pointer;background:var(--bg);transition:.2s}
+.segb.on{background:var(--wood);color:var(--panel);border-color:var(--wood)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.sent{padding:70px 24px;text-align:center}
+.giftgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.giftc{background:linear-gradient(168deg,var(--panel),#F1E5CE);border-radius:20px;padding:30px 28px;text-align:center;display:flex;flex-direction:column;align-items:center;box-shadow:0 10px 26px -14px rgba(58,42,28,.26),inset 0 0 0 1px rgba(92,58,31,.08)}
+.giftc .ys{display:block;font-family:'Bitter',serif;font-weight:700;font-size:19px;margin:12px 0 10px;color:var(--wood)}
+.giftc p{color:var(--ink2);font-size:14px;line-height:1.7;margin-bottom:16px}
+.ibanbox{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--bg);border-radius:14px;padding:14px 18px;font-size:13.5px;width:100%}
+.copyb{font-weight:700;font-size:12px;color:var(--rust);background:none;border:none;cursor:pointer}
+.albumgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.albumc{aspect-ratio:1;background-size:cover;background-position:center;border-radius:14px;filter:sepia(.3) saturate(1.15) brightness(.93);box-shadow:inset 0 0 0 3px rgba(255,255,255,.6)}
+.albumadd{aspect-ratio:1;border:2px dashed var(--line);border-radius:18px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;cursor:pointer;background:none;color:var(--ink2);font-weight:700;font-size:11px;transition:.2s}
+.albumadd:hover{border-color:var(--rust);color:var(--rust)}
+.albumadd span:first-child{font-family:'Yeseva One',serif;font-size:26px;color:var(--rust)}
+.foot{--panel:#2C1F14;--ink2:#C9B79E;background:#2C1F14;color:#F4E9DA;padding:80px 0 0}
+.foot .ys{color:#F4E9DA}
+.footgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:44px;padding-bottom:56px;border-bottom:1px solid rgba(244,233,218,.14)}
+.footh{font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:10px;color:rgba(244,233,218,.5);margin-bottom:16px}
+.footp{color:rgba(244,233,218,.8);font-size:14px;line-height:1.85}
+.reseller{display:flex;align-items:center;justify-content:space-between;padding:22px 0 30px;flex-wrap:wrap;gap:14px}
+.reslo{display:flex;align-items:center;gap:12px}
+.reslo img{height:88px;width:auto;opacity:.9}
+.restx{font-size:11px;color:rgba(244,233,218,.5)}
+.reslink{font-weight:700;font-size:11px;color:rgba(244,233,218,.7);text-decoration:none;border-bottom:1px solid rgba(244,233,218,.3);padding-bottom:2px}
+.wc.t-oliva{--bg:#E7E6D2;--bg2:#DEDDC4;--panel:#F7F6EA;--ink:#20260F;--ink2:#6B7052;--rust:#71802F;--wood:#3A431D;--line:rgba(32,38,15,.18);--navbg:rgba(231,230,210,.9)}
+.wc.t-vino{--bg:#EFE0DE;--bg2:#E7D4D1;--panel:#FAF0EE;--ink:#2E1315;--ink2:#7C5A58;--rust:#8A2F38;--wood:#4B1E22;--line:rgba(46,19,21,.18);--navbg:rgba(239,224,222,.9)}
+.wc.t-mostaza{--bg:#F1E4C4;--bg2:#E9D9B4;--panel:#FBF4E2;--ink:#332A12;--ink2:#8A7748;--rust:#C08A2E;--wood:#5C4419;--line:rgba(51,42,18,.18);--navbg:rgba(241,228,196,.9)}
+.tsw{position:fixed;right:18px;bottom:18px;z-index:50;display:flex;align-items:center;gap:9px;background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:8px 13px;box-shadow:0 8px 28px rgba(0,0,0,.16)}
+.tswl{font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:9px;color:var(--ink2)}
+.tdot{width:22px;height:22px;border-radius:50%;border:1px solid var(--line);cursor:pointer;padding:0}
+.tdot.on{box-shadow:0 0 0 2px var(--panel),0 0 0 4px var(--wood)}
+.tlrow:nth-child(even){grid-template-columns:1fr 150px}
+.tlrow:nth-child(even) .tlimg{order:2}
+.venues{display:flex;gap:14px;overflow-x:auto;padding-bottom:6px;scroll-snap-type:x proximity}
+.ven{flex:0 0 260px;scroll-snap-align:start}
+.giftgrid{grid-template-columns:1.3fr 1fr;grid-auto-rows:auto}
+.giftgrid .giftc:first-child{grid-row:span 2}
+.pg{display:none}.pg.on{display:block}
+@media(max-width:900px){.navlinks{display:none}.herogrid{grid-template-columns:1fr}.trip,.infogrid,.footgrid{grid-template-columns:1fr}.giftgrid{grid-template-columns:1fr}.giftgrid .giftc:first-child{grid-row:auto}.tlrow{grid-template-columns:1fr !important}.rsvp{grid-template-columns:1fr}.rsvpimg{min-height:260px}.row2{grid-template-columns:1fr}.albumgrid{grid-template-columns:repeat(2,1fr)}.ven{flex:0 0 78vw}}
+</style></helmet><div class="wc {{ themeClass }}"><div class="tsw"><span class="tswl">Color</span><button class="tdot {{ tTerra }}" onClick="{{ setTerra }}" style="background:linear-gradient(135deg,#F0E2CC 50%,#B5622E 50%)"></button><button class="tdot {{ tOliva }}" onClick="{{ setOliva }}" style="background:linear-gradient(135deg,#E7E6D2 50%,#71802F 50%)"></button><button class="tdot {{ tVino }}" onClick="{{ setVino }}" style="background:linear-gradient(135deg,#EFE0DE 50%,#8A2F38 50%)"></button><button class="tdot {{ tMostaza }}" onClick="{{ setMostaza }}" style="background:linear-gradient(135deg,#F1E4C4 50%,#C08A2E 50%)"></button></div><div class="nav"><div class="wrap navin"><button class="brand" onClick="{{ goInicio }}">Carlos &amp; Sofía</button><div class="navlinks"><button class="nlk {{ kInicio }}" onClick="{{ goInicio }}">Inicio</button><button class="nlk {{ kHistoria }}" onClick="{{ goHistoria }}">Historia</button><button class="nlk {{ kCeleb }}" onClick="{{ goCeleb }}">Celebración</button><button class="nlk {{ kAsist }}" onClick="{{ goAsist }}">Confirmar</button><button class="nlk {{ kRegalos }}" onClick="{{ goRegalos }}">Regalos</button><button class="nlk {{ kAlbum }}" onClick="{{ goAlbum }}">Álbum</button></div><a class="backsel" href="Showcase%20Kat%20Music.dc.html">↩ Volver al selector</a></div></div>
+
+<div class="grain"></div><div class="pg {{ kInicio }}"><div class="hero"><div class="wrap"><div class="herogrid"><div><span class="hello">Nos casamos · 12.09.2026</span><h1 class="hh">Carlos <em>&amp;</em> Sofía</h1><p class="lede">Nueve años después, hacemos oficial lo que ya sabíamos. Una tarde larga, luz cálida y sitio guardado en la mesa para ti.</p><div class="herocta"><button class="btn" onClick="{{ goAsist }}">Confirmar asistencia</button><button class="btn ghost" onClick="{{ goCeleb }}">Ver el plan</button></div><div class="cdlabel">Faltan para el gran día</div><div class="countdown"><div class="cditem"><b>{{ cdDays }}</b><span>Días</span></div><div class="cditem"><b>{{ cdHours }}</b><span>Horas</span></div><div class="cditem"><b>{{ cdMins }}</b><span>Min</span></div><div class="cditem"><b>{{ cdSecs }}</b><span>Seg</span></div></div></div><div class="frame"><div class="frameimg" style="background-image:url('https://images.unsplash.com/photo-1591604466107-ec97de577aff?auto=format&amp;fit=crop&amp;w=1100&amp;q=80')"></div></div></div></div></div>
+<div class="sec"><div class="wrap"><p class="dropp">Querían que esto fuera más que una fecha en el calendario. Por eso te escribimos a mano, te guardamos sitio en la mesa y te pedimos una sola cosa: que vengas con ganas de celebrar. Lo demás corre de nuestra cuenta.</p><div class="trip"><div class="tripc" style="background-image:url('https://images.unsplash.com/photo-1525772764200-be829a350797?auto=format&amp;fit=crop&amp;w=900&amp;q=80')"></div><div class="tripc mid" style="background-image:url('https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?auto=format&amp;fit=crop&amp;w=900&amp;q=80')"></div><div class="tripc" style="background-image:url('https://images.unsplash.com/photo-1546032996-6dfacbacbf3f?auto=format&amp;fit=crop&amp;w=900&amp;q=80')"></div></div></div></div></div>
+
+<div class="pg {{ kHistoria }}"><div class="sec"><div class="wrap"><div class="sechead"><span class="over">Cómo llegamos hasta aquí</span><h2>Nuestra historia</h2><p>Nueve años dan para muchas historias. Estas son las cinco que mejor nos definen.</p></div><div class="tl"><sc-for list="{{ story }}" as="s" hint-placeholder-count="5"><div class="tlrow"><div class="tlimg" style="background-image:{{ s.bg }}"></div><div><div class="tlyear">{{ s.year }}</div><div class="tlt">{{ s.title }}</div><div class="tltx">{{ s.text }}</div></div></div></sc-for></div></div></div></div>
+
+<div class="pg {{ kCeleb }}"><div class="sec"><div class="wrap"><div class="sechead"><span class="over">El día, hora a hora</span><h2>La celebración</h2><p>Una tarde de septiembre en el centro de Córdoba, con tiempo de sobra para todo lo importante.</p></div><div class="itin"><sc-for list="{{ itinerary }}" as="i" hint-placeholder-count="6"><div class="itrow"><div class="ittime">{{ i.time }}</div><div><div class="itname">{{ i.name }}</div><div class="itd">{{ i.desc }}</div></div><div class="itplace">{{ i.place }}</div></div></sc-for></div><div class="venues"><div class="ven"><div class="venimg" style="background-image:url('https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&amp;fit=crop&amp;w=900&amp;q=80')"></div><div class="venb"><div class="venk">Ceremonia</div><div class="vent">Patio del Círculo</div><div class="venl">17:30 h — Ceremonia civil en el patio columnado del Círculo. Calle Alfonso XIII, 14, Córdoba.</div></div></div><div class="ven"><div class="venimg" style="background-image:url('https://images.unsplash.com/photo-1464047736614-af63643285bf?auto=format&amp;fit=crop&amp;w=900&amp;q=80')"></div><div class="venb"><div class="venk">Cóctel</div><div class="vent">Galería del Círculo</div><div class="venl">18:30 h — Cóctel de bienvenida con música en vivo bajo las guirnaldas de luz.</div></div></div><div class="ven"><div class="venimg" style="background-image:url('https://images.unsplash.com/photo-1502635385003-ee1e6a1a742d?auto=format&amp;fit=crop&amp;w=900&amp;q=80')"></div><div class="venb"><div class="venk">Banquete y fiesta</div><div class="vent">Salón Liceo</div><div class="venl">20:30 h — Cena, brindis y barra libre hasta las 04:00. DJ a partir de las 23:00.</div></div></div></div><div class="infogrid"><div class="infoc"><span class="over">Etiqueta</span><span class="ys">Cóctel elegante</span><p>Sugerimos evitar el blanco y el rojo. Celebramos en los salones del Círculo, sobre suelo de mármol.</p></div><div class="infoc"><span class="over">Transporte</span><span class="ys">Autobús</span><p>Salida a las 16:30 desde Plaza de las Tendillas. Regreso a las 02:00 y 04:00.</p></div><div class="infoc"><span class="over">Niños</span><span class="ys">Rincón infantil</span><p>Habrá monitores y cena especial. Indícanoslo al confirmar para reservarles sitio.</p></div></div></div></div></div>
+
+<div class="pg {{ kRegalos }}"><div class="sec"><div class="wrap"><div class="sechead"><span class="over">Con todo nuestro cariño</span><h2>Vuestro regalo</h2><p>Vuestra presencia es el mejor regalo. Si además queréis ayudarnos a empezar esta nueva etapa, aquí tenéis algunas opciones.</p></div><div class="giftgrid"><div class="giftc"><span class="over">Opción 1</span><span class="ys">Transferencia bancaria</span><p>Para quien prefiera un gesto directo, esta es la cuenta de la luna de miel.</p><div class="ibanbox"><span>ES12 3456 7890 1234 5678 9012</span><button class="copyb" onClick="{{ copyIban }}">{{ copyLabel }}</button></div></div><div class="giftc"><span class="over">Opción 2</span><span class="ys">Luna de miel</span><p>Nos vamos a recorrer la costa amalfitana. Podéis contribuir a una cena, una excursión o una noche de hotel.</p><button class="btn ghost" onClick="{{ noop }}">Ver experiencias</button></div><div class="giftc"><span class="over">Opción 3</span><span class="ys">Lista de bodas</span><p>También tenemos una lista abierta en El Corte Inglés, por si lo preferís.</p><button class="btn ghost" onClick="{{ noop }}">Ver lista</button></div><div class="giftc"><span class="over">Opción 4</span><span class="ys">Un detalle con historia</span><p>Si prefieres algo más personal, cualquier detalle hecho a mano nos hará mucha ilusión.</p></div></div></div></div></div>
+
+<div class="pg {{ kAlbum }}"><div class="sec"><div class="wrap"><div class="sechead"><span class="over">Vuestras fotos, al momento</span><h2>Álbum de la boda</h2><p>Sube tus fotos del día y se suman aquí mismo, en tu propio navegador — sin esperas.</p></div><div class="albumgrid"><button class="albumadd" onClick="{{ pickPhoto }}"><span>+</span><span>Añadir foto</span></button><sc-for list="{{ photos }}" as="p" hint-placeholder-count="7"><div class="albumc" style="background-image:{{ p.bg }}"></div></sc-for></div><input type="file" accept="image/*" multiple style="display:none" ref="{{ fileInputRef }}" onChange="{{ onFiles }}"/></div></div></div>
+
+<div class="pg {{ kAsist }}"><div class="sec"><div class="wrap"><div class="sechead"><span class="over">Te esperamos</span><h2>Confirma tu asistencia</h2><p>Por favor, responde antes del 1 de agosto de 2026. Cualquier duda, escríbenos.</p></div><div class="rsvp"><div class="rsvpf"><sc-if value="{{ notSent }}" hint-placeholder-val="{{ true }}"><div class="field"><label>Nombre y apellidos</label><input placeholder="Tu nombre completo"/></div><div class="field"><label>¿Vendrás a celebrarlo?</label><div class="seg"><button class="segb {{ yesK }}" onClick="{{ setYes }}">Allí estaré</button><button class="segb {{ noK }}" onClick="{{ setNo }}">No podré</button></div></div><div class="row2"><div class="field"><label>Acompañantes</label><input type="number" min="0" placeholder="0"/></div><div class="field"><label>Menú</label><select><option>Sin restricciones</option><option>Vegetariano</option><option>Vegano</option><option>Sin gluten</option></select></div></div><div class="field"><label>Alergias o notas</label><textarea placeholder="Cuéntanos lo que debamos saber"></textarea></div><div class="field"><label>Una canción para la pista</label><input placeholder="La que no puede faltar"/></div><button class="btn" style="width:100%;justify-content:center" onClick="{{ send }}">Enviar confirmación</button></sc-if><sc-if value="{{ sent }}"><div class="sent"><span class="over">Recibido</span><div class="ys" style="font-size:38px;margin:14px 0 10px">¡Gracias!</div><p style="color:var(--ink2)">Hemos guardado tu respuesta. Nos vemos el 12 de septiembre.</p></div></sc-if></div><div class="rsvpimg" style="background-image:url('https://images.unsplash.com/photo-1606216794074-735e91aa2c92?auto=format&amp;fit=crop&amp;w=1100&amp;q=80')"></div></div><div class="infogrid"><div class="infoc"><span class="over">Dónde dormir</span><span class="ys">Hotel Balcón de Córdoba</span><p>Tarifa especial con el código BODACYS. A 6 minutos del Círculo.</p></div><div class="infoc"><span class="over">Regalos</span><span class="ys">Tu presencia</span><p>Si aún así quieres tener un detalle, visita nuestra sección de regalos.</p></div><div class="infoc"><span class="over">Contacto</span><span class="ys">Escríbenos</span><p>hola@carlosysofia.es · +34 600 123 456</p></div></div></div></div></div>
+
+<div class="foot"><div class="wrap"><div class="footgrid"><div><div class="ys" style="font-size:28px">Carlos &amp; Sofía</div><p class="footp" style="margin-top:14px;max-width:34ch">Gracias por acompañarnos en el día más importante. Nos hace inmensa ilusión celebrarlo contigo.</p></div><div><div class="footh">La cita</div><p class="footp">Sábado 12 de septiembre de 2026<br/>17:30 h<br/>Real Círculo de la Amistad<br/>Córdoba</p></div><div><div class="footh">Contacto</div><p class="footp">hola@carlosysofia.es<br/>+34 600 123 456<br/>#CarlosySofia2026</p></div></div><div class="reseller"><div class="reslo"><img src="uploads/katmusic_logo_white_hi.png" alt="Kat Music"/><span class="restx">Invitación digital creada con Kat Music</span></div><a class="reslink" href="https://www.katmusic.es" target="_blank" rel="noopener">Más información →</a></div></div></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { page:'inicio', going:'yes', sent:false, theme:'terra', now:Date.now(), copied:false, photos:[] };
+  fileInputRef = React.createRef();
+  go(p){ this.setState({page:p}); try{window.scrollTo(0,0);}catch(e){} }
+  componentDidMount(){
+    this._tick = setInterval(()=>this.setState({now:Date.now()}), 1000);
+    try{
+      const saved = JSON.parse(localStorage.getItem('cys-album-photos')||'[]');
+      if(saved.length) this.setState({photos:saved});
+    }catch(e){}
+  }
+  componentWillUnmount(){ clearInterval(this._tick); }
+  copyIban(){
+    try{ navigator.clipboard.writeText('ES12 3456 7890 1234 5678 9012'); }catch(e){}
+    this.setState({copied:true});
+    setTimeout(()=>this.setState({copied:false}), 2000);
+  }
+  pickPhoto(){ if(this.fileInputRef.current) this.fileInputRef.current.click(); }
+  onFiles(e){
+    const files = Array.from(e.target.files||[]);
+    files.forEach(f=>{
+      const reader = new FileReader();
+      reader.onload = ()=>{
+        this.setState(s=>{
+          const photos = [{bg:`url('${reader.result}')`}, ...s.photos];
+          try{ localStorage.setItem('cys-album-photos', JSON.stringify(photos)); }catch(err){}
+          return {photos};
+        });
+      };
+      reader.readAsDataURL(f);
+    });
+    e.target.value='';
+  }
+  renderVals(){
+    const U='https://images.unsplash.com/photo-';
+    const Q='?auto=format&fit=crop&w=1000&q=80';
+    const img=id=>`url('${U}${id}${Q}')`;
+    const story=[
+      {year:'2017',title:'Un concierto en Malasaña',text:'Coincidieron en primera fila. Él tarareaba mal; ella se rió. El resto ya es historia.',bg:img('1606216794074-735e91aa2c92')},
+      {year:'2019',title:'Lisboa, primer viaje',text:'Tres días, un mapa arrugado y la certeza de que viajar juntos era fácil.',bg:img('1469371670807-013ccf25f16a')},
+      {year:'2021',title:'Las llaves de casa',text:'Un piso pequeño, demasiadas plantas y la mejor de las rutinas.',bg:img('1546032996-6dfacbacbf3f')},
+      {year:'2024',title:'La pregunta, al amanecer',text:'En la playa, sin testigos más que el mar. Dijo que sí antes de que él terminara.',bg:img('1478146896981-b80fe463b330')},
+      {year:'2026',title:'El sí definitivo',text:'Y aquí estamos, contándotelo para que no te lo pierdas.',bg:img('1591604466107-ec97de577aff')}
+    ];
+    const itinerary=[
+      {time:'16:30',name:'Salida del autobús',desc:'Punto de encuentro en Plaza de las Tendillas.',place:'Córdoba centro'},
+      {time:'17:30',name:'Ceremonia civil',desc:'Bajo los arcos del patio columnado.',place:'Patio del Círculo'},
+      {time:'18:30',name:'Cóctel de bienvenida',desc:'Aperitivos, vermut y música en directo.',place:'Galería'},
+      {time:'20:30',name:'Cena',desc:'Menú de temporada y los brindis de rigor.',place:'Salón Liceo'},
+      {time:'23:00',name:'Apertura de baile',desc:'Empieza la fiesta. DJ y barra libre.',place:'Salón Liceo'},
+      {time:'04:00',name:'Fin de fiesta',desc:'Último autobús de vuelta al centro.',place:'Círculo de la Amistad'}
+    ];
+    const target = new Date('2026-09-12T17:30:00').getTime();
+    const diff = Math.max(0, target - this.state.now);
+    const pad = n=>String(n).padStart(2,'0');
+    const cdDays = Math.floor(diff/86400000);
+    const cdHours = pad(Math.floor(diff/3600000)%24);
+    const cdMins = pad(Math.floor(diff/60000)%60);
+    const cdSecs = pad(Math.floor(diff/1000)%60);
+    const samplePhotos = [
+      {bg:img('1525772764200-be829a350797')},
+      {bg:img('1465495976277-4387d4b0b4c6')},
+      {bg:img('1502635385003-ee1e6a1a742d')}
+    ];
+    const photos = [...this.state.photos, ...samplePhotos];
+    const T=this.state.theme;
+    const tc={terra:'',oliva:'t-oliva',vino:'t-vino',mostaza:'t-mostaza'};
+    return {
+      themeClass:tc[T]||'',
+      tTerra:T==='terra'?'on':'', tOliva:T==='oliva'?'on':'', tVino:T==='vino'?'on':'', tMostaza:T==='mostaza'?'on':'',
+      setTerra:()=>this.setState({theme:'terra'}), setOliva:()=>this.setState({theme:'oliva'}),
+      setVino:()=>this.setState({theme:'vino'}), setMostaza:()=>this.setState({theme:'mostaza'}),
+      story, itinerary, photos,
+      fileInputRef:this.fileInputRef,
+      pickPhoto:()=>this.pickPhoto(),
+      onFiles:(e)=>this.onFiles(e),
+      copyIban:()=>this.copyIban(),
+      copyLabel:this.state.copied?'Copiado':'Copiar',
+      cdDays, cdHours, cdMins, cdSecs,
+      kInicio:this.state.page==='inicio'?'on':'',
+      kHistoria:this.state.page==='historia'?'on':'',
+      kCeleb:this.state.page==='celeb'?'on':'',
+      kAsist:this.state.page==='asist'?'on':'',
+      kRegalos:this.state.page==='regalos'?'on':'',
+      kAlbum:this.state.page==='album'?'on':'',
+      goInicio:()=>this.go('inicio'), goHistoria:()=>this.go('historia'),
+      goCeleb:()=>this.go('celeb'), goAsist:()=>this.go('asist'),
+      goRegalos:()=>this.go('regalos'), goAlbum:()=>this.go('album'),
+      yesK:this.state.going==='yes'?'on':'', noK:this.state.going==='no'?'on':'',
+      setYes:()=>this.setState({going:'yes'}), setNo:()=>this.setState({going:'no'}),
+      sent:this.state.sent, notSent:!this.state.sent,
+      send:()=>this.setState({sent:true}),
+      noop:(e)=>{e.preventDefault();}
+    };
+  }
+}
+</script>
+</body>
+</html>
