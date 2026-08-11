@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet data-dc-atomics><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Domine:wght@600;700&family=Jost:wght@300;400;500&display=swap" rel="stylesheet"><style>
+*{box-sizing:border-box}
+.ed{--paper:#F2EBDF;--paper2:#E9E0D0;--ink:#2A2722;--ink2:#5E574B;--terra:#B05C42;--sage:#7C886C;--line:rgba(42,39,34,.16);--navbg:rgba(242,235,223,.86);background:var(--paper);color:var(--ink);font-family:'Jost',sans-serif;font-weight:300;line-height:1.7;min-height:100vh;overflow-x:hidden;padding-top:94px}
+.ser{font-family:'Cormorant Garamond',serif}
+.over{font-family:'Jost',sans-serif;font-weight:400;letter-spacing:.42em;text-transform:uppercase;font-size:11px;color:var(--terra)}
+.ovk{font-family:'Jost',sans-serif;font-weight:400;letter-spacing:.42em;text-transform:uppercase;font-size:11px;color:var(--ink2)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 40px}
+.nav{position:fixed;top:0;left:0;right:0;z-index:40;padding-top:16px}
+.navin{height:68px;display:flex;align-items:center;justify-content:space-between}
+.nav .navin{background:var(--navbg);backdrop-filter:blur(10px);border:1px solid var(--line);box-shadow:0 14px 32px -16px rgba(42,39,34,.24);border-radius:999px;padding:0 30px}
+.mono{font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:600;letter-spacing:.04em}
+.navlinks{display:flex;gap:34px}
+.nlk{font-family:'Jost',sans-serif;font-weight:400;letter-spacing:.16em;text-transform:uppercase;font-size:11.5px;color:var(--ink2);cursor:pointer;padding-bottom:3px;border-bottom:1px solid transparent;transition:.25s;background:none;border-top:none;border-left:none;border-right:none}
+.nlk.on{color:var(--ink);border-bottom-color:var(--terra)}
+.navdate{font-family:'Jost',sans-serif;font-weight:300;letter-spacing:.16em;text-transform:uppercase;font-size:10.5px;color:var(--ink2)}
+.hero{display:grid;grid-template-columns:1.05fr 1fr;min-height:calc(100vh - 74px)}
+.heroL{display:flex;flex-direction:column;justify-content:center;padding:60px 64px 60px 0}
+.heroR{position:relative;overflow:hidden}
+.heroImg{position:absolute;inset:0;background-size:cover;background-position:center;filter:saturate(.92)}
+.heroR:after{content:'';position:absolute;inset:0;box-shadow:inset 0 0 120px rgba(42,39,34,.22)}
+.names{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(54px,7.4vw,104px);line-height:.96;letter-spacing:-.01em;margin:18px 0 0}
+.amp{font-style:italic;color:var(--terra);font-weight:400}
+.lede{font-family:'Cormorant Garamond',serif;font-size:23px;font-style:italic;color:var(--ink2);max-width:30ch;margin:26px 0 0;line-height:1.45}
+.metarow{display:flex;gap:34px;margin-top:38px;flex-wrap:wrap}
+.meta b{display:block;font-family:'Cormorant Garamond',serif;font-size:25px;font-weight:600;color:var(--ink)}
+.meta span{font-family:'Jost',sans-serif;letter-spacing:.18em;text-transform:uppercase;font-size:10px;color:var(--ink2)}
+.rule{height:1px;background:var(--line);margin:34px 0}
+.btn{display:inline-flex;align-items:center;gap:12px;font-family:'Jost',sans-serif;font-weight:400;letter-spacing:.2em;text-transform:uppercase;font-size:11px;padding:15px 30px;border:1px solid var(--ink);color:var(--ink);background:none;cursor:pointer;transition:.3s;align-self:flex-start}
+.btn:hover{background:var(--ink);color:var(--paper)}
+.btn.terra{border-color:var(--terra);color:var(--paper);background:var(--terra)}
+.btn.terra:hover{background:var(--ink);border-color:var(--ink)}
+.sec{padding:108px 0}
+.sechead{text-align:center;max-width:660px;margin:0 auto 64px}
+.sechead h2{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(38px,5vw,62px);line-height:1.04;margin:14px 0 0}
+.sechead p{color:var(--ink2);margin:18px auto 0;max-width:48ch}
+.trip{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.tripc{aspect-ratio:3/4;background-size:cover;background-position:center;filter:saturate(.92)}
+.tripc.tall{aspect-ratio:3/4;transform:translateY(-26px)}
+.dropp{font-family:'Cormorant Garamond',serif;font-size:27px;line-height:1.5;color:var(--ink);max-width:54ch;margin:0 auto;text-align:center}
+.dropp:first-letter{font-size:74px;float:left;line-height:.78;padding:6px 14px 0 0;color:var(--terra);font-weight:600}
+.tl{position:relative;max-width:920px;margin:0 auto}
+.tl:before{content:'';position:absolute;left:50%;top:0;bottom:0;width:1px;background:var(--line);transform:translateX(-.5px)}
+.tlrow{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;margin-bottom:74px;position:relative}
+.tlrow:last-child{margin-bottom:0}
+.tldot{position:absolute;left:50%;top:50%;width:11px;height:11px;border-radius:50%;background:var(--terra);transform:translate(-50%,-50%);box-shadow:0 0 0 6px var(--paper)}
+.tlimg{aspect-ratio:4/3;background-size:cover;background-position:center;filter:saturate(.92)}
+.tlyear{font-family:'Cormorant Garamond',serif;font-size:54px;font-weight:500;color:var(--terra);line-height:1}
+.tlt{font-family:'Cormorant Garamond',serif;font-size:30px;font-weight:600;margin:8px 0 10px}
+.tltx{color:var(--ink2);font-size:15px}
+.tx-r{text-align:right}
+.itin{max-width:680px;margin:0 auto;border-top:1px solid var(--line)}
+.itrow{display:grid;grid-template-columns:120px 1fr auto;gap:26px;align-items:baseline;padding:24px 4px;border-bottom:1px solid var(--line)}
+.ittime{font-family:'Cormorant Garamond',serif;font-size:30px;font-weight:600;color:var(--terra)}
+.itname{font-family:'Cormorant Garamond',serif;font-size:23px;font-weight:600}
+.itd{color:var(--ink2);font-size:14px;margin-top:3px}
+.itplace{font-family:'Jost',sans-serif;letter-spacing:.16em;text-transform:uppercase;font-size:10px;color:var(--ink2);text-align:right}
+.venues{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.ven{background:var(--paper2);border:1px solid var(--line)}
+.venimg{aspect-ratio:4/3;background-size:cover;background-position:center}
+.venb{padding:26px 26px 30px}
+.venk{font-family:'Jost',sans-serif;letter-spacing:.2em;text-transform:uppercase;font-size:10px;color:var(--terra)}
+.vent{font-family:'Cormorant Garamond',serif;font-size:27px;font-weight:600;margin:8px 0 12px}
+.venl{color:var(--ink2);font-size:14px;line-height:1.6}
+.infogrid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;max-width:920px;margin:64px auto 0}
+.infoc{text-align:center;padding:8px}
+.infoc .ser{display:block;font-size:26px;font-weight:600;margin:10px 0 8px}
+.infoc p{color:var(--ink2);font-size:14px}
+.rsvp{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--line);max-width:1080px;margin:0 auto;background:var(--paper2)}
+.rsvpL{padding:56px 52px;border-right:1px solid var(--line)}
+.rsvpR{position:relative;min-height:520px;background-size:cover;background-position:center}
+.field{margin-bottom:22px}
+.field label{display:block;font-family:'Jost',sans-serif;letter-spacing:.16em;text-transform:uppercase;font-size:10px;color:var(--ink2);margin-bottom:8px}
+.field input,.field textarea,.field select{width:100%;background:transparent;border:none;border-bottom:1px solid var(--line);padding:9px 0;font-family:'Jost',sans-serif;font-weight:300;font-size:15px;color:var(--ink);outline:none}
+.field input:focus,.field textarea:focus,.field select:focus{border-bottom-color:var(--terra)}
+.field textarea{resize:none;min-height:62px}
+.seg{display:flex;gap:10px}
+.segb{flex:1;text-align:center;padding:13px;border:1px solid var(--line);font-family:'Jost',sans-serif;letter-spacing:.12em;text-transform:uppercase;font-size:10.5px;color:var(--ink2);cursor:pointer;background:none;transition:.25s}
+.segb.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.sent{padding:80px 52px;text-align:center}
+.foot{--ink:#201C18;--paper:#EFE7DA;background:var(--ink);color:var(--paper);padding:84px 0 0}
+.foot .ser{color:var(--paper)}
+.footgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:48px;padding-bottom:60px;border-bottom:1px solid rgba(242,235,223,.16)}
+.footh{font-family:'Jost',sans-serif;letter-spacing:.2em;text-transform:uppercase;font-size:10px;color:rgba(242,235,223,.55);margin-bottom:18px}
+.footp{color:rgba(242,235,223,.78);font-size:14px;line-height:1.9}
+.reseller{display:flex;align-items:center;justify-content:space-between;padding:22px 0 30px;flex-wrap:wrap;gap:14px}
+.reslo{display:flex;align-items:center;gap:12px}
+.reslo img{height:92px;width:auto;opacity:.92}
+.restx{font-family:'Jost',sans-serif;font-size:11px;letter-spacing:.04em;color:rgba(242,235,223,.5)}
+.reslink{font-family:'Jost',sans-serif;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:rgba(242,235,223,.6);text-decoration:none;border-bottom:1px solid rgba(242,235,223,.3);padding-bottom:2px}
+.ed.t-salvia{--paper:#ECEEE5;--paper2:#E1E4D7;--ink:#2B2F28;--ink2:#586051;--terra:#6E7E5C;--line:rgba(43,47,40,.15);--navbg:rgba(236,238,229,.86)}
+.ed.t-rosa{--paper:#F5ECE8;--paper2:#ECDFD9;--ink:#3A2C28;--ink2:#6F5A52;--terra:#B97167;--line:rgba(58,44,40,.14);--navbg:rgba(245,236,232,.88)}
+.ed.t-noche{--paper:#1E1B17;--paper2:#272320;--ink:#EFE8DB;--ink2:#B0A695;--terra:#C9784B;--line:rgba(239,232,219,.16);--navbg:rgba(30,27,23,.86)}
+.cdlabel{font-family:'Jost',sans-serif;letter-spacing:.34em;text-transform:uppercase;font-size:10.5px;color:var(--terra);margin-top:36px}
+.countdown{display:flex;gap:0;margin-top:14px;border:1px solid var(--line);background:var(--paper2);max-width:480px}
+.cditem{flex:1;text-align:center;padding:12px 6px;border-right:1px solid var(--line)}
+.cditem:last-child{border-right:none}
+.cditem b{display:block;font-family:'Cormorant Garamond',serif;font-size:96px;font-weight:600;color:var(--terra);line-height:1}
+.cditem span{display:block;font-family:'Jost',sans-serif;letter-spacing:.14em;text-transform:uppercase;font-size:9.5px;color:var(--ink2);margin-top:7px}
+.giftgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;max-width:920px;margin:0 auto}
+.giftc{background:var(--paper2);border:1px solid var(--line);padding:34px 30px;text-align:center;display:flex;flex-direction:column;align-items:center}
+.giftc .ser{display:block;font-family:'Domine',serif;font-weight:700;font-size:19px;margin:12px 0 10px;color:var(--ink)}
+.giftc p{color:var(--ink2);font-size:14px;line-height:1.7;margin-bottom:18px}
+.ibanbox{display:flex;align-items:center;justify-content:space-between;gap:14px;background:var(--paper);border:1px solid var(--line);padding:14px 18px;font-family:'Jost',sans-serif;letter-spacing:.03em;font-size:13.5px;width:100%}
+.copyb{font-family:'Jost',sans-serif;letter-spacing:.12em;text-transform:uppercase;font-size:10px;color:var(--terra);background:none;border:none;cursor:pointer;white-space:nowrap}
+.albumgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.albumc{aspect-ratio:1;background-size:cover;background-position:center}
+.albumadd{aspect-ratio:1;border:1px dashed var(--line);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;cursor:pointer;background:none;color:var(--ink2);font-family:'Jost',sans-serif;letter-spacing:.1em;text-transform:uppercase;font-size:10px;transition:.25s}
+.albumadd:hover{border-color:var(--terra);color:var(--terra)}
+.albumadd span:first-child{font-family:'Cormorant Garamond',serif;font-size:26px;color:var(--terra)}
+.tsw{position:fixed;right:18px;bottom:18px;z-index:50;display:flex;align-items:center;gap:9px;background:var(--paper2);border:1px solid var(--line);border-radius:999px;padding:8px 13px;box-shadow:0 8px 28px rgba(0,0,0,.16)}
+.tswl{font-family:'Jost',sans-serif;font-weight:400;letter-spacing:.18em;text-transform:uppercase;font-size:9px;color:var(--ink2)}
+.tdot{width:21px;height:21px;border-radius:50%;border:1px solid var(--line);cursor:pointer;padding:0}
+.tdot.on{box-shadow:0 0 0 2px var(--paper2),0 0 0 4px var(--ink)}
+.pathline{position:absolute;top:0;bottom:0;width:40px;opacity:.42;pointer-events:none;z-index:0;background:var(--terra);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='240' viewBox='0 0 40 240'%3E%3Cpath d='M20 0 Q36 60 20 120 Q4 180 20 240' fill='none' stroke='%23000' stroke-width='2.4'/%3E%3C/svg%3E") center 0 / 40px 240px repeat-y;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='240' viewBox='0 0 40 240'%3E%3Cpath d='M20 0 Q36 60 20 120 Q4 180 20 240' fill='none' stroke='%23000' stroke-width='2.4'/%3E%3C/svg%3E") center 0 / 40px 240px repeat-y;animation:flowy 18s linear infinite}
+.tl .pathline{left:50%;transform:translateX(-50%)}
+.itin .pathline{left:42px}
+.tl:before{display:none}
+.itin{position:relative}
+.itin .itrow{position:relative;z-index:1}
+@keyframes flowy{0%{-webkit-mask-position:center 0;mask-position:center 0}100%{-webkit-mask-position:center 240px;mask-position:center 240px}}
+.pg{display:none}.pg.on{display:block}
+@media(max-width:900px){.hero{grid-template-columns:1fr}.heroR{min-height:50vh}.heroL{padding:48px 0}.trip,.venues,.infogrid,.footgrid,.giftgrid{grid-template-columns:1fr}.rsvp{grid-template-columns:1fr}.rsvpR{min-height:280px}.tlrow{grid-template-columns:1fr}.tl:before{display:none}.navlinks{display:none}.tx-r{text-align:left}.albumgrid{grid-template-columns:repeat(2,1fr)}.countdown{gap:14px}}
+</style></helmet><div class="ed {{ themeClass }}"><div class="tsw"><span class="tswl">Tema</span><button class="tdot {{ tMarfil }}" onClick="{{ setMarfil }}" style="background:linear-gradient(135deg,#F2EBDF 50%,#B05C42 50%)"></button><button class="tdot {{ tSalvia }}" onClick="{{ setSalvia }}" style="background:linear-gradient(135deg,#ECEEE5 50%,#6E7E5C 50%)"></button><button class="tdot {{ tRosa }}" onClick="{{ setRosa }}" style="background:linear-gradient(135deg,#F5ECE8 50%,#B97167 50%)"></button><button class="tdot {{ tNoche }}" onClick="{{ setNoche }}" style="background:linear-gradient(135deg,#1E1B17 50%,#C9784B 50%)"></button></div><div class="nav"><div class="wrap navin"><button class="mono" onClick="{{ goInicio }}" style="background:none;border:none;cursor:pointer">C <span class="amp ser">&amp;</span> S</button><div class="navlinks"><button class="nlk {{ kInicio }}" onClick="{{ goInicio }}">Inicio</button><button class="nlk {{ kHistoria }}" onClick="{{ goHistoria }}">Nuestra historia</button><button class="nlk {{ kCeleb }}" onClick="{{ goCeleb }}">Celebración</button><button class="nlk {{ kAsist }}" onClick="{{ goAsist }}">Confirmar</button><button class="nlk {{ kRegalos }}" onClick="{{ goRegalos }}">Regalos</button><button class="nlk {{ kAlbum }}" onClick="{{ goAlbum }}">Álbum</button></div><a href="Showcase%20Kat%20Music.dc.html" style="font-family:'Jost',sans-serif;font-weight:400;letter-spacing:.16em;text-transform:uppercase;font-size:10px;color:var(--ink2);text-decoration:none;border:1px solid var(--line);padding:8px 15px;border-radius:999px;display:inline-flex;align-items:center;gap:8px;white-space:nowrap">↩ Volver al selector</a></div></div>
+
+<div class="pg {{ kInicio }}"><div class="hero"><div class="wrap" style="display:contents"><div class="heroL" style="padding-left:40px"><span class="over">Tenemos el placer de invitarte</span><h1 class="names ser">Carlos <span class="amp">&amp;</span> Sofía</h1><p class="lede">Después de nueve años, mil canciones y un sinfín de planes, hemos decidido seguir bailando juntos para siempre.</p><div class="metarow"><div class="meta"><b>Sábado, 12 de septiembre</b><span>2026 · 17:30 h</span></div><div class="meta"><b>Real Círculo de la Amistad</b><span>Córdoba · centro histórico</span></div></div><div class="cdlabel">Faltan para el gran día</div><div class="countdown"><div class="cditem"><b>{{ cdDays }}</b><span>Días</span></div><div class="cditem"><b>{{ cdHours }}</b><span>Horas</span></div><div class="cditem"><b>{{ cdMins }}</b><span>Min</span></div><div class="cditem"><b>{{ cdSecs }}</b><span>Seg</span></div></div><div class="rule"></div><button class="btn terra" onClick="{{ goAsist }}">Confirmar asistencia</button></div></div><div class="heroR"><div class="heroImg" style="background-image:url('https://images.unsplash.com/photo-1546032996-6dfacbacbf3f?auto=format&amp;fit=crop&amp;w=1500&amp;q=80')"></div></div></div>
+<div class="sec"><div class="wrap"><p class="dropp ser">Querían que esto fuera más que una fecha en el calendario. Por eso te escribimos a mano, te guardamos sitio en la mesa y te pedimos una sola cosa: que vengas con ganas de celebrar. Lo demás —la música, las flores, el último baile— corre de nuestra cuenta.</p></div></div>
+<div class="sec" style="padding-top:0"><div class="wrap"><div class="trip"><div class="tripc" style="background-image:url('https://images.unsplash.com/photo-1525772764200-be829a350797?auto=format&amp;fit=crop&amp;w=900&amp;q=80')"></div><div class="tripc tall" style="background-image:url('https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?auto=format&amp;fit=crop&amp;w=900&amp;q=80')"></div><div class="tripc" style="background-image:url('https://images.unsplash.com/photo-1591604466107-ec97de577aff?auto=format&amp;fit=crop&amp;w=900&amp;q=80')"></div></div></div></div></div>
+
+<div class="pg {{ kHistoria }}"><div class="sec"><div class="wrap"><div class="sechead"><span class="over">Cómo llegamos hasta aquí</span><h2 class="ser">Nuestra historia</h2><p>Nueve años dan para muchas historias. Estas son las cinco que mejor nos definen.</p></div><div class="tl"><span class="pathline"></span><sc-for list="{{ story }}" as="s" hint-placeholder-count="5"><div class="tlrow"><div class="tldot"></div><sc-if value="{{ s.left }}" hint-placeholder-val="{{ true }}"><div class="tx-r"><div class="tlyear ser">{{ s.year }}</div><div class="tlt ser">{{ s.title }}</div><div class="tltx">{{ s.text }}</div></div><div class="tlimg" style="background-image:{{ s.bg }}"></div></sc-if><sc-if value="{{ s.right }}"><div class="tlimg" style="background-image:{{ s.bg }}"></div><div><div class="tlyear ser">{{ s.year }}</div><div class="tlt ser">{{ s.title }}</div><div class="tltx">{{ s.text }}</div></div></sc-if></div></sc-for></div></div></div></div>
+
+<div class="pg {{ kCeleb }}"><div class="sec"><div class="wrap"><div class="sechead"><span class="over">El día, hora a hora</span><h2 class="ser">La celebración</h2><p>Una tarde de septiembre en el centro de Córdoba, con tiempo de sobra para todo lo importante.</p></div><div class="itin"><span class="pathline"></span><sc-for list="{{ itinerary }}" as="i" hint-placeholder-count="6"><div class="itrow"><div class="ittime ser">{{ i.time }}</div><div><div class="itname ser">{{ i.name }}</div><div class="itd">{{ i.desc }}</div></div><div class="itplace">{{ i.place }}</div></div></sc-for></div></div></div>
+<div class="sec" style="padding-top:0"><div class="wrap"><div class="venues"><div class="ven"><div class="venimg" style="background-image:url('https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&amp;fit=crop&amp;w=900&amp;q=80')"></div><div class="venb"><div class="venk">Ceremonia</div><div class="vent ser">Patio del Círculo</div><div class="venl">17:30 h — Ceremonia civil en el patio columnado del Círculo. Calle Alfonso XIII, 14, Córdoba.</div></div></div><div class="ven"><div class="venimg" style="background-image:url('https://images.unsplash.com/photo-1464047736614-af63643285bf?auto=format&amp;fit=crop&amp;w=900&amp;q=80')"></div><div class="venb"><div class="venk">Cóctel</div><div class="vent ser">Galería del Círculo</div><div class="venl">18:30 h — Cóctel de bienvenida con música en vivo bajo las guirnaldas de luz.</div></div></div><div class="ven"><div class="venimg" style="background-image:url('https://images.unsplash.com/photo-1502635385003-ee1e6a1a742d?auto=format&amp;fit=crop&amp;w=900&amp;q=80')"></div><div class="venb"><div class="venk">Banquete y fiesta</div><div class="vent ser">Salón Liceo</div><div class="venl">20:30 h — Cena, brindis y barra libre hasta las 04:00. DJ a partir de las 23:00.</div></div></div></div><div class="infogrid"><div class="infoc"><span class="over">Etiqueta</span><span class="ser">Cóctel elegante</span><p>Sugerimos evitar el blanco y el rojo. Celebramos en los salones del Círculo, sobre suelo de mármol.</p></div><div class="infoc"><span class="over">Transporte</span><span class="ser">Autobús</span><p>Salida a las 16:30 desde Plaza de las Tendillas. Regreso a las 02:00 y 04:00.</p></div><div class="infoc"><span class="over">Niños</span><span class="ser">Rincón infantil</span><p>Habrá monitores y cena especial. Indícanoslo al confirmar para reservarles sitio.</p></div></div></div></div></div>
+
+<div class="pg {{ kAsist }}"><div class="sec"><div class="wrap"><div class="sechead"><span class="over">Te esperamos</span><h2 class="ser">Confirma tu asistencia</h2><p>Por favor, responde antes del 1 de agosto de 2026. Cualquier duda, escríbenos.</p></div><div class="rsvp"><div class="rsvpL"><sc-if value="{{ notSent }}" hint-placeholder-val="{{ true }}"><div class="field"><label>Nombre y apellidos</label><input placeholder="Tu nombre completo"/></div><div class="field"><label>¿Vendrás a celebrarlo?</label><div class="seg"><button class="segb {{ yesK }}" onClick="{{ setYes }}">Allí estaré</button><button class="segb {{ noK }}" onClick="{{ setNo }}">No podré</button></div></div><div class="row2"><div class="field"><label>Acompañantes</label><input type="number" min="0" placeholder="0"/></div><div class="field"><label>Menú</label><select><option>Sin restricciones</option><option>Vegetariano</option><option>Vegano</option><option>Sin gluten</option></select></div></div><div class="field"><label>Alergias o notas</label><textarea placeholder="Cuéntanos lo que debamos saber"></textarea></div><div class="field"><label>Una canción para la pista</label><input placeholder="La que no puede faltar"/></div><button class="btn terra" style="width:100%;justify-content:center" onClick="{{ send }}">Enviar confirmación</button></sc-if><sc-if value="{{ sent }}"><div class="sent"><span class="over">Recibido</span><div class="ser" style="font-size:40px;font-weight:500;margin:16px 0 12px">¡Gracias!</div><p style="color:var(--ink2)">Hemos guardado tu respuesta. Nos vemos el 12 de septiembre — prepara el baile.</p></div></sc-if></div><div class="rsvpR" style="background-image:url('https://images.unsplash.com/photo-1606216794074-735e91aa2c92?auto=format&amp;fit=crop&amp;w=1100&amp;q=80')"></div></div><div class="infogrid"><div class="infoc"><span class="over">Dónde dormir</span><span class="ser">Hotel Balcón de Córdoba</span><p>Tarifa especial con el código BODACYS. A 6 minutos del Círculo.</p></div><div class="infoc"><span class="over">Regalos</span><span class="ser">Vuestra presencia</span><p>Si además queréis tener un detalle: ES12 3456 7890 1234 5678 9012.</p></div><div class="infoc"><span class="over">Contacto</span><span class="ser">Estamos al habla</span><p>hola@carlosysofia.es · +34 600 123 456 · #CarlosySofia2026</p></div></div></div></div></div>
+
+<div class="pg {{ kRegalos }}"><div class="sec"><div class="wrap"><div class="sechead"><span class="over">Con todo nuestro cariño</span><h2 class="ser">Vuestro regalo</h2><p>Vuestra presencia es el mejor regalo. Si además queréis ayudarnos a empezar esta nueva etapa, aquí tenéis algunas opciones.</p></div><div class="giftgrid"><div class="giftc"><span class="over">Opción 1</span><span class="ser">Transferencia bancaria</span><p>Para quien prefiera un gesto directo, esta es la cuenta de la luna de miel.</p><div class="ibanbox"><span>ES12 3456 7890 1234 5678 9012</span><button class="copyb" onClick="{{ copyIban }}">{{ copyLabel }}</button></div></div><div class="giftc"><span class="over">Opción 2</span><span class="ser">Luna de miel</span><p>Nos vamos a recorrer la costa amalfitana. Podéis contribuir a una cena, una excursión o una noche de hotel.</p><button class="btn" onClick="{{ noop }}">Ver experiencias</button></div><div class="giftc"><span class="over">Opción 3</span><span class="ser">Lista de bodas</span><p>También tenemos una lista abierta en El Corte Inglés, por si lo preferís.</p><button class="btn" onClick="{{ noop }}">Ver lista</button></div><div class="giftc"><span class="over">Opción 4</span><span class="ser">Un detalle con historia</span><p>Si prefieres algo más personal, cualquier detalle hecho a mano nos hará mucha ilusión.</p></div></div></div></div></div>
+
+<div class="pg {{ kAlbum }}"><div class="sec"><div class="wrap"><div class="sechead"><span class="over">Vuestras fotos, al momento</span><h2 class="ser">Álbum de la boda</h2><p>Sube tus fotos del día y se suman aquí mismo, en tu propio navegador — sin esperas.</p></div><div class="albumgrid"><button class="albumadd" onClick="{{ pickPhoto }}"><span>+</span><span>Añadir foto</span></button><sc-for list="{{ photos }}" as="p" hint-placeholder-count="7"><div class="albumc" style="background-image:{{ p.bg }}"></div></sc-for></div><input type="file" accept="image/*" multiple style="display:none" ref="{{ fileInputRef }}" onChange="{{ onFiles }}"/></div></div></div>
+
+<div class="foot"><div class="wrap"><div class="footgrid"><div><div class="mono" style="color:var(--paper);font-size:30px">Carlos <span class="amp">&amp;</span> Sofía</div><p class="footp" style="margin-top:14px;max-width:34ch">Gracias por acompañarnos en el día más importante. Nos hace inmensa ilusión celebrarlo contigo.</p></div><div><div class="footh">La cita</div><p class="footp">Sábado 12 de septiembre de 2026<br/>17:30 h<br/>Real Círculo de la Amistad<br/>Córdoba</p></div><div><div class="footh">Contacto</div><p class="footp">hola@carlosysofia.es<br/>+34 600 123 456<br/>#CarlosySofia2026</p></div></div><div class="reseller"><div class="reslo"><img src="uploads/katmusic_logo_white_hi.png" alt="Kat Music"/><span class="restx">Invitación digital creada con Kat Music</span></div><a class="reslink" href="https://www.katmusic.es" target="_blank" rel="noopener">Más información →</a></div></div></div></div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { page:'inicio', going:'yes', sent:false, theme:'marfil', now:Date.now(), copied:false, photos:[] };
+  fileInputRef = React.createRef();
+  go(p){ this.setState({page:p}); try{window.scrollTo(0,0);}catch(e){} }
+  componentDidMount(){
+    this._tick = setInterval(()=>this.setState({now:Date.now()}), 1000);
+    try{
+      const saved = JSON.parse(localStorage.getItem('cys-album-photos')||'[]');
+      if(saved.length) this.setState({photos:saved});
+    }catch(e){}
+  }
+  componentWillUnmount(){ clearInterval(this._tick); }
+  copyIban(){
+    try{ navigator.clipboard.writeText('ES12 3456 7890 1234 5678 9012'); }catch(e){}
+    this.setState({copied:true});
+    setTimeout(()=>this.setState({copied:false}), 2000);
+  }
+  pickPhoto(){ if(this.fileInputRef.current) this.fileInputRef.current.click(); }
+  onFiles(e){
+    const files = Array.from(e.target.files||[]);
+    files.forEach(f=>{
+      const reader = new FileReader();
+      reader.onload = ()=>{
+        this.setState(s=>{
+          const photos = [{bg:`url('${reader.result}')`}, ...s.photos];
+          try{ localStorage.setItem('cys-album-photos', JSON.stringify(photos)); }catch(err){}
+          return {photos};
+        });
+      };
+      reader.readAsDataURL(f);
+    });
+    e.target.value='';
+  }
+  renderVals(){
+    const U='https://images.unsplash.com/photo-';
+    const Q='?auto=format&fit=crop&w=1000&q=80';
+    const img=id=>`url('${U}${id}${Q}')`;
+    const story=[
+      {year:'2017',title:'Un concierto en Malasaña',text:'Coincidieron en primera fila. Él tarareaba mal; ella se rió. El resto ya es historia.',left:true},
+      {year:'2019',title:'Lisboa, primer viaje',text:'Tres días, un mapa arrugado y la certeza de que viajar juntos era fácil.',right:true,bg:img('1469371670807-013ccf25f16a')},
+      {year:'2021',title:'Las llaves de casa',text:'Un piso pequeño, demasiadas plantas y la mejor de las rutinas.',left:true},
+      {year:'2024',title:'La pregunta, al amanecer',text:'En la playa, sin testigos más que el mar. Dijo que sí antes de que él terminara.',right:true,bg:img('1478146896981-b80fe463b330')},
+      {year:'2026',title:'El sí definitivo',text:'Y aquí estamos, contándotelo para que no te lo pierdas.',left:true}
+    ];
+    story[0].bg=img('1606216794074-735e91aa2c92');
+    story[2].bg=img('1546032996-6dfacbacbf3f');
+    story[4].bg=img('1591604466107-ec97de577aff');
+    const itinerary=[
+      {time:'16:30',name:'Salida del autobús',desc:'Punto de encuentro en Plaza de las Tendillas.',place:'Córdoba centro'},
+      {time:'17:30',name:'Ceremonia civil',desc:'Bajo los arcos del patio columnado.',place:'Patio del Círculo'},
+      {time:'18:30',name:'Cóctel de bienvenida',desc:'Aperitivos, vermut y música en directo.',place:'Galería'},
+      {time:'20:30',name:'Cena',desc:'Menú de temporada y los brindis de rigor.',place:'Salón Liceo'},
+      {time:'23:00',name:'Apertura de baile',desc:'Empieza la fiesta. DJ y barra libre.',place:'Salón Liceo'},
+      {time:'04:00',name:'Fin de fiesta',desc:'Último autobús de vuelta al centro.',place:'Círculo de la Amistad'}
+    ];
+    const T=this.state.theme;
+    const tc={marfil:'',salvia:'t-salvia',rosa:'t-rosa',noche:'t-noche'};
+    const target = new Date('2026-09-12T17:30:00').getTime();
+    const diff = Math.max(0, target - this.state.now);
+    const pad = n=>String(n).padStart(2,'0');
+    const cdDays = Math.floor(diff/86400000);
+    const cdHours = pad(Math.floor(diff/3600000)%24);
+    const cdMins = pad(Math.floor(diff/60000)%60);
+    const cdSecs = pad(Math.floor(diff/1000)%60);
+    const samplePhotos = [
+      {bg:img('1525772764200-be829a350797')},
+      {bg:img('1465495976277-4387d4b0b4c6')},
+      {bg:img('1591604466107-ec97de577aff')}
+    ];
+    const photos = [...this.state.photos, ...samplePhotos];
+    return {
+      story, itinerary, photos,
+      fileInputRef:this.fileInputRef,
+      pickPhoto:()=>this.pickPhoto(),
+      onFiles:(e)=>this.onFiles(e),
+      copyIban:()=>this.copyIban(),
+      copyLabel:this.state.copied?'Copiado':'Copiar',
+      cdDays, cdHours, cdMins, cdSecs,
+      kRegalos:this.state.page==='regalos'?'on':'',
+      kAlbum:this.state.page==='album'?'on':'',
+      goRegalos:()=>this.go('regalos'), goAlbum:()=>this.go('album'),
+      themeClass:tc[T]||'',
+      tMarfil:T==='marfil'?'on':'', tSalvia:T==='salvia'?'on':'', tRosa:T==='rosa'?'on':'', tNoche:T==='noche'?'on':'',
+      setMarfil:()=>this.setState({theme:'marfil'}), setSalvia:()=>this.setState({theme:'salvia'}),
+      setRosa:()=>this.setState({theme:'rosa'}), setNoche:()=>this.setState({theme:'noche'}),
+      kInicio:this.state.page==='inicio'?'on':'',
+      kHistoria:this.state.page==='historia'?'on':'',
+      kCeleb:this.state.page==='celeb'?'on':'',
+      kAsist:this.state.page==='asist'?'on':'',
+      goInicio:()=>this.go('inicio'), goHistoria:()=>this.go('historia'),
+      goCeleb:()=>this.go('celeb'), goAsist:()=>this.go('asist'),
+      yesK:this.state.going==='yes'?'on':'', noK:this.state.going==='no'?'on':'',
+      setYes:()=>this.setState({going:'yes'}), setNo:()=>this.setState({going:'no'}),
+      sent:this.state.sent, notSent:!this.state.sent,
+      send:()=>this.setState({sent:true}),
+      noop:(e)=>{e.preventDefault();}
+    };
+  }
+}
+</script>
+</body>
+</html>
