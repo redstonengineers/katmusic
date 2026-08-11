@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet data-dc-atomics><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,600;1,6..96,400&family=Albert+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet"><style>
+*{box-sizing:border-box}
+.lx{--bg:#EFEBE3;--bg2:#E8E3DA;--panel:#FFFFFF;--ink:#151109;--ink2:#665C4F;--gold:#B08D57;--gold2:#8C6D3E;--line:rgba(176,141,87,.4);--navbg:rgba(239,235,227,.92);background:
+linear-gradient(120deg,rgba(176,141,87,.10) 0%,transparent 20%,transparent 80%,rgba(176,141,87,.10) 100%),
+linear-gradient(58deg,transparent 42%,rgba(23,19,15,.035) 43%,transparent 44%,transparent 60%,rgba(23,19,15,.03) 61%,transparent 62%),
+linear-gradient(-52deg,transparent 30%,rgba(176,141,87,.06) 31%,transparent 32%,transparent 70%,rgba(176,141,87,.05) 71%,transparent 72%),
+repeating-linear-gradient(100deg,rgba(23,19,15,.02) 0px,rgba(23,19,15,.02) 1px,transparent 1px,transparent 60px),
+var(--bg);color:var(--ink);font-family:'Albert Sans',sans-serif;font-weight:400;line-height:1.7;min-height:100vh;overflow-x:hidden;padding-top:100px}
+.bd{font-family:'Bodoni Moda',serif}
+.over{font-family:'Albert Sans',sans-serif;font-weight:600;letter-spacing:.36em;text-transform:uppercase;font-size:10px;color:var(--gold2)}
+.wrap{max-width:1160px;margin:0 auto;padding:0 40px}
+.nav{position:fixed;top:0;left:0;right:0;z-index:40;padding-top:16px}
+.navin{height:74px;display:flex;align-items:center;justify-content:space-between}
+.nav .navin{background:var(--navbg);backdrop-filter:blur(14px);border:1px solid var(--gold);box-shadow:0 16px 36px -18px rgba(23,19,15,.4);border-radius:6px;padding:0 30px}
+.brand{font-family:'Bodoni Moda',serif;font-size:24px;letter-spacing:.05em;color:var(--ink);cursor:pointer;background:none;border:none}
+.navlinks{display:flex;gap:30px}
+.nlk{font-family:'Albert Sans',sans-serif;font-weight:500;letter-spacing:.1em;text-transform:uppercase;font-size:11px;color:var(--ink2);cursor:pointer;background:none;border:none;padding-bottom:5px;border-bottom:1px solid transparent;transition:.25s}
+.nlk.on{color:var(--ink);border-bottom-color:var(--gold)}
+.backsel{font-family:'Albert Sans',sans-serif;font-weight:500;letter-spacing:.06em;font-size:11.5px;color:var(--ink2);text-decoration:none;border:1px solid var(--line);padding:9px 16px;white-space:nowrap;display:inline-flex;align-items:center;gap:7px}
+.btn{display:inline-flex;align-items:center;gap:12px;font-family:'Albert Sans',sans-serif;font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:11.5px;padding:16px 32px;background:var(--ink);color:var(--bg);border:1px solid var(--ink);cursor:pointer;transition:.25s}
+.btn:hover{background:var(--gold);border-color:var(--gold);color:var(--ink)}
+.btn.ghost{background:none;color:var(--ink);border:1px solid var(--gold)}
+.btn.ghost:hover{background:var(--gold);color:#fff}
+.orn{display:flex;align-items:center;gap:16px}
+.orn:before,.orn:after{content:'';height:1px;width:50px;background:linear-gradient(90deg,transparent,var(--gold))}
+.orn:after{background:linear-gradient(90deg,var(--gold),transparent)}
+.dia{width:6px;height:6px;background:var(--gold);transform:rotate(45deg)}
+.hero{padding:68px 0 0}
+.herogrid{display:grid;grid-template-columns:1.06fr .94fr;gap:58px;align-items:center}
+.hh{font-family:'Bodoni Moda',serif;font-size:clamp(48px,7vw,92px);line-height:1.02;margin:22px 0 0}
+.hh i{font-style:italic;color:var(--gold2)}
+.lede{font-size:17px;color:var(--ink2);max-width:38ch;margin:24px 0 30px}
+.herocta{display:flex;gap:12px;flex-wrap:wrap}
+.frame{position:relative;padding:16px;border:1px solid var(--gold);outline:1px solid var(--gold);outline-offset:8px;box-shadow:0 40px 70px -26px rgba(23,19,15,.4)}
+.frame:before,.frame:after{content:'';position:absolute;width:26px;height:26px;border:1.5px solid var(--gold)}
+.frame:before{top:-17px;left:-17px;border-right:none;border-bottom:none}
+.frame:after{bottom:-17px;right:-17px;border-left:none;border-top:none}
+.frameimg{aspect-ratio:4/4.6;background-size:cover;background-position:center;filter:grayscale(.18) contrast(1.06) brightness(.98)}
+.cdlabel{font-family:'Albert Sans',sans-serif;font-weight:600;letter-spacing:.3em;text-transform:uppercase;font-size:10px;color:var(--gold2);margin-top:36px}
+.countdown{display:flex;gap:0;margin-top:14px;border:1px solid var(--line);max-width:440px}
+.cditem{flex:1;text-align:center;padding:14px 6px;border-right:1px solid var(--line)}
+.cditem:last-child{border-right:none}
+.cditem b{display:block;font-family:'Bodoni Moda',serif;font-size:92px;color:var(--gold2);line-height:1}
+.cditem span{display:block;font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink2);margin-top:7px}
+.sec{padding:76px 0}
+.sechead{text-align:center;max-width:640px;margin:0 auto 40px}
+.sechead .orn{justify-content:center;margin-bottom:20px}
+.sechead h2{font-family:'Bodoni Moda',serif;font-size:clamp(36px,4.8vw,58px);margin:14px 0 0}
+.sechead p{color:var(--ink2);margin:16px auto 0;max-width:46ch}
+.dropp{font-family:'Albert Sans',sans-serif;font-weight:300;font-size:18px;line-height:1.85;color:var(--ink);max-width:58ch;margin:0 auto;text-align:center}
+.trip{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;margin-top:32px;background:var(--gold)}
+.tripc{aspect-ratio:3/4;background-size:cover;background-position:center;background-color:var(--bg);filter:grayscale(.18) contrast(1.05)}
+.tl{max-width:900px;margin:0 auto;display:flex;flex-direction:column;gap:1px;border:1px solid var(--line)}
+.tlrow{display:grid;grid-template-columns:150px 1fr;gap:32px;align-items:center;background:var(--panel);padding:28px}
+.tlimg{aspect-ratio:1;background-size:cover;background-position:center;filter:grayscale(.18) contrast(1.05)}
+.tlyear{font-family:'Bodoni Moda',serif;font-size:28px;color:var(--gold2)}
+.tlt{font-weight:600;font-size:19px;margin:8px 0 8px}
+.tltx{color:var(--ink2);font-size:14px}
+.itin{max-width:740px;margin:0 auto;border:1px solid var(--line)}
+.itrow{display:grid;grid-template-columns:96px 1fr auto;gap:24px;align-items:center;padding:22px 24px;background:var(--panel);border-bottom:1px solid var(--line)}
+.itrow:last-child{border-bottom:none}
+.ittime{font-family:'Bodoni Moda',serif;font-size:26px;color:var(--gold2)}
+.itname{font-weight:600;font-size:16.5px}
+.itd{color:var(--ink2);font-size:13.5px;margin-top:3px}
+.itplace{font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink2);text-align:right}
+.venues{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;margin-top:32px;background:var(--gold)}
+.ven{background:var(--panel)}
+.venimg{aspect-ratio:4/3;background-size:cover;background-position:center;filter:grayscale(.18) contrast(1.05)}
+.venb{padding:26px 24px 30px}
+.venk{font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:9.5px;color:var(--gold2)}
+.vent{font-family:'Bodoni Moda',serif;font-size:23px;margin:10px 0 10px}
+.venl{color:var(--ink2);font-size:13.5px;line-height:1.6}
+.infogrid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--gold);max-width:920px;margin:32px auto 0;border:1px solid var(--gold)}
+.infoc{background:var(--panel);text-align:center;padding:28px 22px}
+.infoc .bd{display:block;font-size:20px;margin:10px 0 8px}
+.infoc p{color:var(--ink2);font-size:13.5px}
+.rsvp{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line)}
+.rsvpf{padding:56px 52px;background:var(--panel);border-right:1px solid var(--line)}
+.rsvpimg{background-size:cover;background-position:center;min-height:520px;filter:grayscale(.18) contrast(1.05)}
+.field{margin-bottom:22px}
+.field label{display:block;font-weight:600;letter-spacing:.1em;text-transform:uppercase;font-size:10px;color:var(--gold2);margin-bottom:9px}
+.field input,.field textarea,.field select{width:100%;background:transparent;border:none;border-bottom:1px solid var(--line);padding:9px 0;font-family:'Albert Sans',sans-serif;font-size:15px;color:var(--ink);outline:none}
+.field input:focus,.field textarea:focus,.field select:focus{border-bottom-color:var(--gold)}
+.field textarea{resize:none;min-height:60px}
+.seg{display:flex;gap:10px}
+.segb{flex:1;text-align:center;padding:13px;border:1px solid var(--line);font-weight:600;letter-spacing:.06em;text-transform:uppercase;font-size:11px;color:var(--ink2);cursor:pointer;background:none;transition:.2s}
+.segb.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.sent{padding:70px 24px;text-align:center;background:var(--panel)}
+.giftgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--gold);border:1px solid var(--gold)}
+.giftc{background:var(--panel);padding:36px 30px;text-align:center;display:flex;flex-direction:column;align-items:center}
+.giftc .bd{display:block;font-family:'Albert Sans',sans-serif;font-weight:600;letter-spacing:.01em;font-size:19px;margin:12px 0 10px;color:var(--ink)}
+.giftc p{color:var(--ink2);font-size:14px;line-height:1.7;margin-bottom:18px}
+.ibanbox{display:flex;align-items:center;justify-content:space-between;gap:14px;border:1px solid var(--line);padding:14px 18px;font-size:13px;width:100%}
+.copyb{font-weight:600;letter-spacing:.1em;text-transform:uppercase;font-size:10.5px;color:var(--gold2);background:none;border:none;cursor:pointer}
+.albumgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--gold);border:1px solid var(--gold)}
+.albumc{aspect-ratio:1;background-size:cover;background-position:center;background-color:var(--bg);filter:grayscale(.18) contrast(1.05)}
+.albumadd{aspect-ratio:1;background:var(--panel);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;cursor:pointer;border:none;color:var(--ink2);font-weight:600;letter-spacing:.1em;text-transform:uppercase;font-size:9.5px;transition:.2s}
+.albumadd:hover{color:var(--gold2)}
+.albumadd span:first-child{font-family:'Bodoni Moda',serif;font-size:26px;color:var(--gold2)}
+.foot{--bg:#171310;--ink2:#B9AE9A;background:#171310;color:#F1EEE8;padding:84px 0 0}
+.foot .bd{color:#F1EEE8}
+.footgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:44px;padding-bottom:56px;border-bottom:1px solid rgba(176,141,87,.24)}
+.footh{font-weight:600;letter-spacing:.16em;text-transform:uppercase;font-size:10px;color:var(--gold);margin-bottom:16px}
+.footp{color:rgba(241,238,232,.8);font-size:14px;line-height:1.85}
+.reseller{display:flex;align-items:center;justify-content:space-between;padding:22px 0 30px;flex-wrap:wrap;gap:14px}
+.reslo{display:flex;align-items:center;gap:12px}
+.reslo img{height:88px;width:auto;opacity:.9}
+.restx{font-size:11px;color:rgba(241,238,232,.5)}
+.reslink{font-weight:600;font-size:11px;color:rgba(241,238,232,.7);text-decoration:none;border-bottom:1px solid rgba(176,141,87,.4);padding-bottom:2px}
+.lx.t-azul{--gold:#2C4A6E;--gold2:#1D3350;--bg:#ECEFF2;--line:rgba(44,74,110,.35);--panel:#FFFFFF;--ink:#10161E;--ink2:#57626E}
+.lx.t-esmeralda{--gold:#2F5D42;--gold2:#1F3F2C;--bg:#EBF0EA;--line:rgba(47,93,66,.35);--panel:#FFFFFF;--ink:#0F1A13;--ink2:#57685C}
+.lx.t-burdeos{--gold:#7A2E3D;--gold2:#551F29;--bg:#F1EBEA;--line:rgba(122,46,61,.35);--panel:#FFFFFF;--ink:#1C0F11;--ink2:#6E5658}
+.tsw{position:fixed;right:18px;bottom:18px;z-index:50;display:flex;align-items:center;gap:9px;background:var(--panel);border:1px solid var(--line);padding:8px 13px;box-shadow:0 8px 28px rgba(0,0,0,.16)}
+.tswl{font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:9px;color:var(--ink2)}
+.tdot{width:22px;height:22px;border-radius:50%;border:1px solid var(--line);cursor:pointer;padding:0}
+.tdot.on{box-shadow:0 0 0 2px var(--panel),0 0 0 4px var(--ink)}
+/* historia — formal numbered index instead of image-row grid */
+.tl{max-width:820px;border:1px solid var(--gold)}
+.tlrow{grid-template-columns:64px 1fr;gap:24px;position:relative}
+.tlrow .tlimg{display:none}
+.tlrow:before{content:counter(idx,decimal-leading-zero);counter-increment:idx;font-family:'Bodoni Moda',serif;font-size:30px;color:var(--gold);align-self:center;text-align:center}
+.tl{counter-reset:idx}
+/* celebración — stacked alternating panels instead of 3-col grid */
+.venues{display:flex;flex-direction:column;gap:1px;grid-template-columns:none}
+.ven{display:grid;grid-template-columns:240px 1fr}
+.ven:nth-child(even){grid-template-columns:1fr 240px}
+.ven:nth-child(even) .venimg{order:2}
+.venimg{aspect-ratio:auto;height:100%}
+.venb{display:flex;flex-direction:column;justify-content:center}
+.pg{display:none}.pg.on{display:block}
+@media(max-width:900px){.navlinks{display:none}.herogrid{grid-template-columns:1fr}.trip,.infogrid,.footgrid,.giftgrid{grid-template-columns:1fr}.tlrow{grid-template-columns:1fr}.tlrow:before{display:none}.ven,.ven:nth-child(even){grid-template-columns:1fr}.venimg{aspect-ratio:4/3}.rsvp{grid-template-columns:1fr}.rsvpimg{min-height:260px}.row2{grid-template-columns:1fr}.albumgrid{grid-template-columns:repeat(2,1fr)}}
+</style></helmet><div class="lx {{ themeClass }}"><div class="tsw"><span class="tswl">Color</span><button class="tdot {{ tOro }}" onClick="{{ setOro }}" style="background:linear-gradient(135deg,#EFEBE3 50%,#B08D57 50%)"></button><button class="tdot {{ tAzul }}" onClick="{{ setAzul }}" style="background:linear-gradient(135deg,#ECEFF2 50%,#2C4A6E 50%)"></button><button class="tdot {{ tEsmeralda }}" onClick="{{ setEsmeralda }}" style="background:linear-gradient(135deg,#EBF0EA 50%,#2F5D42 50%)"></button><button class="tdot {{ tBurdeos }}" onClick="{{ setBurdeos }}" style="background:linear-gradient(135deg,#F1EBEA 50%,#7A2E3D 50%)"></button></div><div class="nav"><div class="wrap navin"><button class="brand" onClick="{{ goInicio }}">C · S</button><div class="navlinks"><button class="nlk {{ kInicio }}" onClick="{{ goInicio }}">Inicio</button><button class="nlk {{ kHistoria }}" onClick="{{ goHistoria }}">Historia</button><button class="nlk {{ kCeleb }}" onClick="{{ goCeleb }}">Celebración</button><button class="nlk {{ kAsist }}" onClick="{{ goAsist }}">Confirmar</button><button class="nlk {{ kRegalos }}" onClick="{{ goRegalos }}">Regalos</button><button class="nlk {{ kAlbum }}" onClick="{{ goAlbum }}">Álbum</button></div><a class="backsel" href="Showcase%20Kat%20Music.dc.html">↩ Volver al selector</a></div></div>
+
+<div style="height:6px;background:linear-gradient(90deg,transparent,var(--gold) 20%,var(--gold) 80%,transparent)"></div><div class="pg {{ kInicio }}"><div class="hero"><div class="wrap"><div class="herogrid"><div><span class="over">Nos casamos · 12 de septiembre</span><h1 class="hh">Carlos <i>&amp;</i> Sofía</h1><p class="lede">Después de nueve años, mil canciones y un sinfín de planes, hemos decidido seguir bailando juntos para siempre.</p><div class="herocta"><button class="btn" onClick="{{ goAsist }}">Confirmar asistencia</button><button class="btn ghost" onClick="{{ goCeleb }}">Ver el plan</button></div><div class="cdlabel">Faltan para el gran día</div><div class="countdown"><div class="cditem"><b>{{ cdDays }}</b><span>Días</span></div><div class="cditem"><b>{{ cdHours }}</b><span>Horas</span></div><div class="cditem"><b>{{ cdMins }}</b><span>Min</span></div><div class="cditem"><b>{{ cdSecs }}</b><span>Seg</span></div></div></div><div class="frame"><div class="frameimg" style="background-image:url('https://images.unsplash.com/photo-1591604466107-ec97de577aff?auto=format&amp;fit=crop&amp;w=1100&amp;q=80')"></div></div></div></div></div>
+<div class="sec"><div class="wrap"><div class="orn" style="justify-content:center;margin-bottom:28px"><span class="dia"></span></div><p class="dropp">Querían que esto fuera más que una fecha en el calendario. Por eso te escribimos a mano, te guardamos sitio en la mesa y te pedimos una sola cosa: que vengas con ganas de celebrar. Lo demás corre de nuestra cuenta.</p><div class="trip"><div class="tripc" style="background-image:url('https://images.unsplash.com/photo-1525772764200-be829a350797?auto=format&amp;fit=crop&amp;w=900&amp;q=80')"></div><div class="tripc" style="background-image:url('https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?auto=format&amp;fit=crop&amp;w=900&amp;q=80')"></div><div class="tripc" style="background-image:url('https://images.unsplash.com/photo-1546032996-6dfacbacbf3f?auto=format&amp;fit=crop&amp;w=900&amp;q=80')"></div></div></div></div></div>
+
+<div class="pg {{ kHistoria }}"><div class="sec"><div class="wrap"><div class="sechead"><div class="orn"><span class="dia"></span></div><span class="over">Cómo llegamos hasta aquí</span><h2>Nuestra historia</h2><p>Nueve años dan para muchas historias. Estas son las cinco que mejor nos definen.</p></div><div class="tl"><sc-for list="{{ story }}" as="s" hint-placeholder-count="5"><div class="tlrow"><div class="tlimg" style="background-image:{{ s.bg }}"></div><div><div class="tlyear">{{ s.year }}</div><div class="tlt">{{ s.title }}</div><div class="tltx">{{ s.text }}</div></div></div></sc-for></div></div></div></div>
+
+<div class="pg {{ kCeleb }}"><div class="sec"><div class="wrap"><div class="sechead"><div class="orn"><span class="dia"></span></div><span class="over">El día, hora a hora</span><h2>La celebración</h2><p>Una tarde de septiembre en el centro de Córdoba, con tiempo de sobra para todo lo importante.</p></div><div class="itin"><sc-for list="{{ itinerary }}" as="i" hint-placeholder-count="6"><div class="itrow"><div class="ittime">{{ i.time }}</div><div><div class="itname">{{ i.name }}</div><div class="itd">{{ i.desc }}</div></div><div class="itplace">{{ i.place }}</div></div></sc-for></div><div class="venues"><div class="ven"><div class="venimg" style="background-image:url('https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&amp;fit=crop&amp;w=900&amp;q=80')"></div><div class="venb"><div class="venk">Ceremonia</div><div class="vent">Patio del Círculo</div><div class="venl">17:30 h — Ceremonia civil en el patio columnado del Círculo. Calle Alfonso XIII, 14, Córdoba.</div></div></div><div class="ven"><div class="venimg" style="background-image:url('https://images.unsplash.com/photo-1464047736614-af63643285bf?auto=format&amp;fit=crop&amp;w=900&amp;q=80')"></div><div class="venb"><div class="venk">Cóctel</div><div class="vent">Galería del Círculo</div><div class="venl">18:30 h — Cóctel de bienvenida con música en vivo bajo las guirnaldas de luz.</div></div></div><div class="ven"><div class="venimg" style="background-image:url('https://images.unsplash.com/photo-1502635385003-ee1e6a1a742d?auto=format&amp;fit=crop&amp;w=900&amp;q=80')"></div><div class="venb"><div class="venk">Banquete y fiesta</div><div class="vent">Salón Liceo</div><div class="venl">20:30 h — Cena, brindis y barra libre hasta las 04:00. DJ a partir de las 23:00.</div></div></div></div><div class="infogrid"><div class="infoc"><span class="over">Etiqueta</span><span class="bd">Cóctel elegante</span><p>Sugerimos evitar el blanco y el rojo. Celebramos en los salones del Círculo, sobre suelo de mármol.</p></div><div class="infoc"><span class="over">Transporte</span><span class="bd">Autobús</span><p>Salida a las 16:30 desde Plaza de las Tendillas. Regreso a las 02:00 y 04:00.</p></div><div class="infoc"><span class="over">Niños</span><span class="bd">Rincón infantil</span><p>Habrá monitores y cena especial. Indícanoslo al confirmar para reservarles sitio.</p></div></div></div></div></div>
+
+<div class="pg {{ kRegalos }}"><div class="sec"><div class="wrap"><div class="sechead"><div class="orn"><span class="dia"></span></div><span class="over">Con todo nuestro cariño</span><h2>Vuestro regalo</h2><p>Vuestra presencia es el mejor regalo. Si además queréis ayudarnos a empezar esta nueva etapa, aquí tenéis algunas opciones.</p></div><div class="giftgrid"><div class="giftc"><span class="over">Opción 1</span><span class="bd">Transferencia bancaria</span><p>Para quien prefiera un gesto directo, esta es la cuenta de la luna de miel.</p><div class="ibanbox"><span>ES12 3456 7890 1234 5678 9012</span><button class="copyb" onClick="{{ copyIban }}">{{ copyLabel }}</button></div></div><div class="giftc"><span class="over">Opción 2</span><span class="bd">Luna de miel</span><p>Nos vamos a recorrer la costa amalfitana. Podéis contribuir a una cena, una excursión o una noche de hotel.</p><button class="btn ghost" onClick="{{ noop }}">Ver experiencias</button></div><div class="giftc"><span class="over">Opción 3</span><span class="bd">Lista de bodas</span><p>También tenemos una lista abierta en El Corte Inglés, por si lo preferís.</p><button class="btn ghost" onClick="{{ noop }}">Ver lista</button></div><div class="giftc"><span class="over">Opción 4</span><span class="bd">Un detalle con historia</span><p>Si prefieres algo más personal, cualquier detalle hecho a mano nos hará mucha ilusión.</p></div></div></div></div></div>
+
+<div class="pg {{ kAlbum }}"><div class="sec"><div class="wrap"><div class="sechead"><div class="orn"><span class="dia"></span></div><span class="over">Vuestras fotos, al momento</span><h2>Álbum de la boda</h2><p>Sube tus fotos del día y se suman aquí mismo, en tu propio navegador — sin esperas.</p></div><div class="albumgrid"><button class="albumadd" onClick="{{ pickPhoto }}"><span>+</span><span>Añadir foto</span></button><sc-for list="{{ photos }}" as="p" hint-placeholder-count="7"><div class="albumc" style="background-image:{{ p.bg }}"></div></sc-for></div><input type="file" accept="image/*" multiple style="display:none" ref="{{ fileInputRef }}" onChange="{{ onFiles }}"/></div></div></div>
+
+<div class="pg {{ kAsist }}"><div class="sec"><div class="wrap"><div class="sechead"><div class="orn"><span class="dia"></span></div><span class="over">Te esperamos</span><h2>Confirma tu asistencia</h2><p>Por favor, responde antes del 1 de agosto de 2026. Cualquier duda, escríbenos.</p></div><div class="rsvp"><div class="rsvpf"><sc-if value="{{ notSent }}" hint-placeholder-val="{{ true }}"><div class="field"><label>Nombre y apellidos</label><input placeholder="Tu nombre completo"/></div><div class="field"><label>¿Vendrás a celebrarlo?</label><div class="seg"><button class="segb {{ yesK }}" onClick="{{ setYes }}">Allí estaré</button><button class="segb {{ noK }}" onClick="{{ setNo }}">No podré</button></div></div><div class="row2"><div class="field"><label>Acompañantes</label><input type="number" min="0" placeholder="0"/></div><div class="field"><label>Menú</label><select><option>Sin restricciones</option><option>Vegetariano</option><option>Vegano</option><option>Sin gluten</option></select></div></div><div class="field"><label>Alergias o notas</label><textarea placeholder="Cuéntanos lo que debamos saber"></textarea></div><div class="field"><label>Una canción para la pista</label><input placeholder="La que no puede faltar"/></div><button class="btn" style="width:100%;justify-content:center" onClick="{{ send }}">Enviar confirmación</button></sc-if><sc-if value="{{ sent }}"><div class="sent"><span class="over">Recibido</span><div class="bd" style="font-size:40px;margin:14px 0 10px">¡Gracias!</div><p style="color:var(--ink2)">Hemos guardado tu respuesta. Nos vemos el 12 de septiembre.</p></div></sc-if></div><div class="rsvpimg" style="background-image:url('https://images.unsplash.com/photo-1606216794074-735e91aa2c92?auto=format&amp;fit=crop&amp;w=1100&amp;q=80')"></div></div><div class="infogrid"><div class="infoc"><span class="over">Dónde dormir</span><span class="bd">Hotel Balcón de Córdoba</span><p>Tarifa especial con el código BODACYS. A 6 minutos del Círculo.</p></div><div class="infoc"><span class="over">Regalos</span><span class="bd">Tu presencia</span><p>Si aún así quieres tener un detalle, visita nuestra sección de regalos.</p></div><div class="infoc"><span class="over">Contacto</span><span class="bd">Escríbenos</span><p>hola@carlosysofia.es · +34 600 123 456</p></div></div></div></div></div>
+
+<div class="foot"><div class="wrap"><div class="footgrid"><div><div class="bd" style="font-size:28px">Carlos &amp; Sofía</div><p class="footp" style="margin-top:14px;max-width:34ch">Gracias por acompañarnos en el día más importante. Nos hace inmensa ilusión celebrarlo contigo.</p></div><div><div class="footh">La cita</div><p class="footp">Sábado 12 de septiembre de 2026<br/>17:30 h<br/>Real Círculo de la Amistad<br/>Córdoba</p></div><div><div class="footh">Contacto</div><p class="footp">hola@carlosysofia.es<br/>+34 600 123 456<br/>#CarlosySofia2026</p></div></div><div class="reseller"><div class="reslo"><img src="uploads/katmusic_logo_white_hi.png" alt="Kat Music"/><span class="restx">Invitación digital creada con Kat Music</span></div><a class="reslink" href="https://www.katmusic.es" target="_blank" rel="noopener">Más información →</a></div></div></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { page:'inicio', going:'yes', sent:false, theme:'oro', now:Date.now(), copied:false, photos:[] };
+  fileInputRef = React.createRef();
+  go(p){ this.setState({page:p}); try{window.scrollTo(0,0);}catch(e){} }
+  componentDidMount(){
+    this._tick = setInterval(()=>this.setState({now:Date.now()}), 1000);
+    try{
+      const saved = JSON.parse(localStorage.getItem('cys-album-photos')||'[]');
+      if(saved.length) this.setState({photos:saved});
+    }catch(e){}
+  }
+  componentWillUnmount(){ clearInterval(this._tick); }
+  copyIban(){
+    try{ navigator.clipboard.writeText('ES12 3456 7890 1234 5678 9012'); }catch(e){}
+    this.setState({copied:true});
+    setTimeout(()=>this.setState({copied:false}), 2000);
+  }
+  pickPhoto(){ if(this.fileInputRef.current) this.fileInputRef.current.click(); }
+  onFiles(e){
+    const files = Array.from(e.target.files||[]);
+    files.forEach(f=>{
+      const reader = new FileReader();
+      reader.onload = ()=>{
+        this.setState(s=>{
+          const photos = [{bg:`url('${reader.result}')`}, ...s.photos];
+          try{ localStorage.setItem('cys-album-photos', JSON.stringify(photos)); }catch(err){}
+          return {photos};
+        });
+      };
+      reader.readAsDataURL(f);
+    });
+    e.target.value='';
+  }
+  renderVals(){
+    const U='https://images.unsplash.com/photo-';
+    const Q='?auto=format&fit=crop&w=1000&q=80';
+    const img=id=>`url('${U}${id}${Q}')`;
+    const story=[
+      {year:'2017',title:'Un concierto en Malasaña',text:'Coincidieron en primera fila. Él tarareaba mal; ella se rió. El resto ya es historia.',bg:img('1606216794074-735e91aa2c92')},
+      {year:'2019',title:'Lisboa, primer viaje',text:'Tres días, un mapa arrugado y la certeza de que viajar juntos era fácil.',bg:img('1469371670807-013ccf25f16a')},
+      {year:'2021',title:'Las llaves de casa',text:'Un piso pequeño, demasiadas plantas y la mejor de las rutinas.',bg:img('1546032996-6dfacbacbf3f')},
+      {year:'2024',title:'La pregunta, al amanecer',text:'En la playa, sin testigos más que el mar. Dijo que sí antes de que él terminara.',bg:img('1478146896981-b80fe463b330')},
+      {year:'2026',title:'El sí definitivo',text:'Y aquí estamos, contándotelo para que no te lo pierdas.',bg:img('1591604466107-ec97de577aff')}
+    ];
+    const itinerary=[
+      {time:'16:30',name:'Salida del autobús',desc:'Punto de encuentro en Plaza de las Tendillas.',place:'Córdoba centro'},
+      {time:'17:30',name:'Ceremonia civil',desc:'Bajo los arcos del patio columnado.',place:'Patio del Círculo'},
+      {time:'18:30',name:'Cóctel de bienvenida',desc:'Aperitivos, vermut y música en directo.',place:'Galería'},
+      {time:'20:30',name:'Cena',desc:'Menú de temporada y los brindis de rigor.',place:'Salón Liceo'},
+      {time:'23:00',name:'Apertura de baile',desc:'Empieza la fiesta. DJ y barra libre.',place:'Salón Liceo'},
+      {time:'04:00',name:'Fin de fiesta',desc:'Último autobús de vuelta al centro.',place:'Círculo de la Amistad'}
+    ];
+    const target = new Date('2026-09-12T17:30:00').getTime();
+    const diff = Math.max(0, target - this.state.now);
+    const pad = n=>String(n).padStart(2,'0');
+    const cdDays = Math.floor(diff/86400000);
+    const cdHours = pad(Math.floor(diff/3600000)%24);
+    const cdMins = pad(Math.floor(diff/60000)%60);
+    const cdSecs = pad(Math.floor(diff/1000)%60);
+    const samplePhotos = [
+      {bg:img('1525772764200-be829a350797')},
+      {bg:img('1465495976277-4387d4b0b4c6')},
+      {bg:img('1502635385003-ee1e6a1a742d')}
+    ];
+    const photos = [...this.state.photos, ...samplePhotos];
+    const T=this.state.theme;
+    const tc={oro:'',azul:'t-azul',esmeralda:'t-esmeralda',burdeos:'t-burdeos'};
+    return {
+      themeClass:tc[T]||'',
+      tOro:T==='oro'?'on':'', tAzul:T==='azul'?'on':'', tEsmeralda:T==='esmeralda'?'on':'', tBurdeos:T==='burdeos'?'on':'',
+      setOro:()=>this.setState({theme:'oro'}), setAzul:()=>this.setState({theme:'azul'}),
+      setEsmeralda:()=>this.setState({theme:'esmeralda'}), setBurdeos:()=>this.setState({theme:'burdeos'}),
+      story, itinerary, photos,
+      fileInputRef:this.fileInputRef,
+      pickPhoto:()=>this.pickPhoto(),
+      onFiles:(e)=>this.onFiles(e),
+      copyIban:()=>this.copyIban(),
+      copyLabel:this.state.copied?'Copiado':'Copiar',
+      cdDays, cdHours, cdMins, cdSecs,
+      kInicio:this.state.page==='inicio'?'on':'',
+      kHistoria:this.state.page==='historia'?'on':'',
+      kCeleb:this.state.page==='celeb'?'on':'',
+      kAsist:this.state.page==='asist'?'on':'',
+      kRegalos:this.state.page==='regalos'?'on':'',
+      kAlbum:this.state.page==='album'?'on':'',
+      goInicio:()=>this.go('inicio'), goHistoria:()=>this.go('historia'),
+      goCeleb:()=>this.go('celeb'), goAsist:()=>this.go('asist'),
+      goRegalos:()=>this.go('regalos'), goAlbum:()=>this.go('album'),
+      yesK:this.state.going==='yes'?'on':'', noK:this.state.going==='no'?'on':'',
+      setYes:()=>this.setState({going:'yes'}), setNo:()=>this.setState({going:'no'}),
+      sent:this.state.sent, notSent:!this.state.sent,
+      send:()=>this.setState({sent:true}),
+      noop:(e)=>{e.preventDefault();}
+    };
+  }
+}
+</script>
+</body>
+</html>
