@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet data-dc-atomics=""><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&amp;family=Familjen+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet"><style>
+*{box-sizing:border-box}
+.sh{--kat:#9B2230;--kat2:#C03546;--bg:#14100F;--bg2:#1C1614;--paper:#F3EFE7;--mut:#9A938C;--line:rgba(243,239,231,.14);background:var(--bg);color:var(--paper);font-family:'Familjen Grotesk',sans-serif;min-height:100vh;overflow-x:hidden}
+.br{font-family:'Bricolage Grotesque',sans-serif}
+.wrap{max-width:1240px;margin:0 auto;padding:0 44px}
+.top{display:flex;align-items:center;justify-content:space-between;height:84px;border-bottom:1px solid var(--line)}
+.katlock{display:flex;align-items:center;gap:13px}
+.katlock img{height:34px}
+.katlock span{font-family:'Familjen Grotesk',sans-serif;font-weight:600;letter-spacing:.04em;font-size:14px;color:var(--paper)}
+.tlab{font-family:'Familjen Grotesk',sans-serif;font-weight:600;letter-spacing:.16em;text-transform:uppercase;font-size:11px;color:var(--mut)}
+.flow{position:relative;height:64px;margin-top:-1px;overflow:hidden;pointer-events:none;-webkit-mask:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent);mask:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent)}
+.fl{position:absolute;inset:0;background-repeat:repeat-x;background-position:0 center}
+.fl1{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='44' viewBox='0 0 240 44'%3E%3Cpath d='M0 22 Q60 7 120 22 T240 22' fill='none' stroke='%23C03546' stroke-width='1.4'/%3E%3C/svg%3E");background-size:240px 44px;opacity:.6;animation:flowx 13s linear infinite}
+.fl2{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='62' viewBox='0 0 240 62'%3E%3Cpath d='M0 31 Q60 9 120 31 T240 31' fill='none' stroke='%239B2230' stroke-width='1.2'/%3E%3C/svg%3E");background-size:240px 62px;opacity:.42;animation:flowx 21s linear infinite reverse}
+.fl3{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='34' viewBox='0 0 240 34'%3E%3Cpath d='M0 17 Q60 27 120 17 T240 17' fill='none' stroke='%23E2566E' stroke-width='1'/%3E%3C/svg%3E");background-size:240px 34px;opacity:.3;animation:flowx 9s linear infinite}
+@keyframes flowx{to{background-position-x:-240px}}
+.hero{display:grid;grid-template-columns:1.3fr .7fr;gap:56px;align-items:center;padding:74px 0 60px}
+.herotext{max-width:680px}
+.herologo{display:flex;align-items:center;justify-content:center;position:relative}
+.herologo:before{content:'';position:absolute;width:70%;aspect-ratio:1/1;border-radius:50%;background:radial-gradient(circle,rgba(214,64,86,.36),rgba(192,53,70,0) 67%);filter:blur(32px);z-index:0;animation:katHalo 5s ease-in-out infinite;pointer-events:none}
+.herologo img{position:relative;z-index:1;width:100%;max-width:340px;height:auto;filter:drop-shadow(0 0 12px rgba(214,64,86,.38)) drop-shadow(0 0 28px rgba(192,53,70,.2));animation:katGlow 5s ease-in-out infinite}
+@keyframes katHalo{0%,100%{opacity:.48;transform:scale(.95)}50%{opacity:.85;transform:scale(1.05)}}
+@keyframes katGlow{0%,100%{filter:drop-shadow(0 0 10px rgba(214,64,86,.3)) drop-shadow(0 0 24px rgba(192,53,70,.16))}50%{filter:drop-shadow(0 0 17px rgba(226,78,98,.52)) drop-shadow(0 0 42px rgba(214,64,86,.3))}}
+.kicker{display:inline-flex;align-items:center;gap:10px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:11px;color:var(--kat2)}
+.kicker:before{content:'';width:28px;height:2px;background:var(--kat)}
+.h1{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:clamp(46px,7vw,88px);line-height:.92;letter-spacing:-.035em;margin:22px 0 0}
+.h1 em{font-style:normal;color:var(--kat2)}
+.sub{color:var(--mut);font-size:18px;max-width:60ch;margin:24px 0 0;line-height:1.6}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding-bottom:50px}
+.card{display:block;text-decoration:none;color:var(--paper);background:var(--bg2);border:1px solid var(--line);transition:.25s;overflow:hidden}
+.card:hover{transform:translateY(-5px);border-color:rgba(243,239,231,.3)}
+.thumb{aspect-ratio:4/3;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;background-size:cover;background-position:center}
+.thumb:before{content:'';position:absolute;inset:0;z-index:0}
+.thumb>div{position:relative;z-index:1}
+.cb{padding:24px 24px 28px}
+.cno{font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:12px;color:var(--mut);letter-spacing:.04em}
+.ct{font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:23px;margin:8px 0 8px;letter-spacing:-.01em}
+.cd{color:var(--mut);font-size:14px;line-height:1.55}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.tag{font-size:10.5px;font-weight:600;letter-spacing:.04em;color:var(--mut);border:1px solid var(--line);padding:4px 9px;border-radius:999px}
+.go{display:inline-flex;align-items:center;gap:8px;margin-top:18px;font-weight:600;font-size:14px;color:var(--kat2)}
+.tEd{background-image:linear-gradient(185deg,rgba(20,16,10,.08),rgba(20,16,10,.72)),url('https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80');flex-direction:column}
+.tEd .lab{font-family:'Familjen Grotesk',sans-serif;letter-spacing:.4em;text-transform:uppercase;font-size:9px;color:#E3AE94}
+.tEd .nm{font-family:'Bricolage Grotesque',sans-serif;font-style:italic;font-weight:600;font-size:40px;color:#F8F3EA;line-height:1;margin-top:8px;letter-spacing:-.02em}
+.tEd .dt{margin-top:10px;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#D9D1C2}
+.tDe{background-image:linear-gradient(185deg,rgba(6,10,8,.35),rgba(6,10,8,.82)),url('https://images.unsplash.com/photo-1478146896981-b80fe463b330?auto=format&fit=crop&w=800&q=80')}
+.tDe .ring{border:1px solid #C6A35A;outline:1px solid rgba(198,163,90,.4);outline-offset:5px;padding:22px 26px}
+.tDe .lab{font-family:'Bricolage Grotesque',sans-serif;letter-spacing:.34em;text-transform:uppercase;font-size:8.5px;color:#C6A35A}
+.tDe .nm{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:30px;color:#E6CD95;line-height:1;margin-top:8px;letter-spacing:-.02em}
+.tMo{background-image:linear-gradient(185deg,rgba(15,13,9,.1),rgba(15,13,9,.78)),url('https://images.unsplash.com/photo-1487014679447-9f8336841d58?auto=format&fit=crop&w=800&q=80');color:#F1EEE4;align-items:flex-start;text-align:left}
+.tMo .lab{font-family:'Familjen Grotesk',sans-serif;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:9px;color:#8C90FF}
+.tMo .nm{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:30px;line-height:.9;letter-spacing:-.03em;margin-top:10px;color:#F1EEE4}
+.tMo .nm b{color:#8C90FF;font-weight:600}
+.tCh{background-image:linear-gradient(185deg,rgba(15,10,7,.15),rgba(15,10,7,.8)),url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=80');flex-direction:column}
+.tCh .lab{font-family:'Familjen Grotesk',sans-serif;font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:9px;color:#E0A24A}
+.tCh .nm{font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:34px;color:#F0EADF;line-height:.95;margin-top:10px;letter-spacing:-.03em;text-transform:lowercase}
+.tCh .nm b{color:#E0A24A;font-weight:600}
+.tWc{background-image:linear-gradient(185deg,rgba(35,22,12,.15),rgba(35,22,12,.78)),url('https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=80');flex-direction:column}
+.tWc .lab{font-family:'Familjen Grotesk',sans-serif;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:9px;color:#E7A360}
+.tWc .nm{font-family:Georgia,serif;font-weight:700;font-size:32px;color:#F8EFDF;line-height:1;margin-top:8px}
+.tMd{background-image:linear-gradient(185deg,rgba(10,20,24,.05),rgba(10,20,24,.62)),url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80');flex-direction:column}
+.tMd .lab{font-family:'Familjen Grotesk',sans-serif;font-weight:700;letter-spacing:.28em;text-transform:uppercase;font-size:8.5px;color:#9FDCE8}
+.tMd .nm{font-family:Georgia,serif;font-style:italic;font-size:34px;color:#FBFAF6;line-height:1;margin-top:10px}
+.tBt{background-image:linear-gradient(185deg,rgba(16,22,12,.15),rgba(16,22,12,.78)),url('https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?auto=format&fit=crop&w=800&q=80');flex-direction:column}
+.tBt .lab{font-family:'Familjen Grotesk',sans-serif;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:9px;color:#B7CB9C}
+.tBt .nm{font-family:Georgia,serif;font-size:32px;color:#F3F0E1;line-height:1;margin-top:10px}
+.tLx{background-image:linear-gradient(185deg,rgba(10,8,5,.2),rgba(10,8,5,.82)),url('https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=800&q=80');flex-direction:column}
+.tLx .lab{font-family:'Familjen Grotesk',sans-serif;font-weight:700;letter-spacing:.3em;text-transform:uppercase;font-size:8.5px;color:#D4B583}
+.tLx .nm{font-family:Georgia,serif;font-size:32px;color:#F5F0E6;line-height:1;margin-top:10px}
+.note{display:flex;align-items:center;gap:14px;padding:22px 0 70px;color:var(--mut);font-size:13px;flex-wrap:wrap}
+.reslink{color:var(--paper);text-decoration:none;border-bottom:1px solid var(--kat);padding-bottom:2px;font-weight:600}
+@media(max-width:900px){.grid{grid-template-columns:1fr}}
+</style></helmet><div class="sh"><div class="wrap"><div class="top"><div class="katlock"><img src="uploads/katmusic_logo_white_hi.png" alt="Kat Music"><span>Invitaciones digitales</span></div><div class="tlab">Demo · 8 estilos</div></div>
+<div class="flow" aria-hidden="true"><div class="fl fl1"></div><div class="fl fl2"></div><div class="fl fl3"></div></div>
+<div class="hero"><div class="herotext"><span class="kicker">Muestra para clientes</span><h1 class="h1 br">Una boda,<br><em>ocho maneras</em> de contarla.</h1><p class="sub">La misma invitación —Carlos &amp; Sofía, 12 de septiembre— diseñada en ocho direcciones visuales completamente distintas. Cada propuesta incluye inicio, historia, celebración, regalos, álbum y confirmación de asistencia.</p></div><div class="herologo"><img src="uploads/katmusic_logo_hi.png" alt="Kat Music"></div></div>
+<div class="grid"><a class="card" href="Carlos%20y%20Sofia%20-%20Editorial.dc.html"><div class="thumb tEd"><div><div class="lab">Nos casamos</div><div class="nm">Carlos &amp; Sofía</div><div class="dt">12 · 09 · 2026</div></div></div><div class="cb"><div class="cno">Estilo 01</div><div class="ct br">Editorial</div><div class="cd">Elegancia de revista: serif fino, marfil cálido y mucho aire. Sobrio y atemporal.</div><div class="tags"><span class="tag">Cormorant</span><span class="tag">Marfil · Terracota</span><span class="tag">Sereno</span></div><span class="go">Ver invitación →</span></div></a>
+<a class="card" href="Carlos%20y%20Sofia%20-%20Art%20Deco.dc.html"><div class="thumb tDe"><div class="ring"><div class="lab">Nos casamos</div><div class="nm">Carlos &amp; Sofía</div></div></div><div class="cb"><div class="cno">Estilo 02</div><div class="ct br">Nocturno<br></div><div class="cd">Glamour de gala: fondo oscuro, oro y caligrafía. Dramático y de noche.</div><div class="tags"><span class="tag">Cinzel · Pinyon</span><span class="tag">Verde · Oro</span><span class="tag">Lujo</span></div><span class="go">Ver invitación →</span></div></a>
+<a class="card" href="Carlos%20y%20Sofia%20-%20Moderno.dc.html"><div class="thumb tMo"><div><div class="lab">Nos casamos · 12.09.26</div><div class="nm">Carlos<b>&amp;</b>Sofía</div></div></div><div class="cb"><div class="cno">Estilo 03</div><div class="ct br">Moderno</div><div class="cd">Editorial contemporáneo: tipografía grande, retícula marcada y un azul eléctrico.</div><div class="tags"><span class="tag">Bricolage</span><span class="tag">Hueso · Índigo</span><span class="tag">Audaz</span></div><span class="go">Ver invitación →</span></div></a><a class="card" href="Carlos%20y%20Sofia%20-%20Chill%20One.dc.html"><div class="thumb tCh"><div><div class="lab">✦ nos casamos</div><div class="nm">carlos <b>&amp;</b> sofía</div></div></div><div class="cb"><div class="cno">Estilo 04</div><div class="ct br">Chill One</div><div class="cd">Cálido y relajado: fondo oscuro, ámbar miel y minúsculas. Cercano y sin protocolo.</div><div class="tags"><span class="tag">Bricolage</span><span class="tag">Oscuro · Ámbar</span><span class="tag">Relajado</span></div><span class="go">Ver invitación →</span></div></a>
+<a class="card" href="Carlos%20y%20Sofia%20-%20Warm%20Cabin.dc.html"><div class="thumb tWc"><div><div class="lab">Nos casamos</div><div class="nm">Carlos &amp; Sofía</div></div></div><div class="cb"><div class="cno">Estilo 05</div><div class="ct br">Warm Cabin</div><div class="cd">La calidez de un refugio de madera: tonos tierra, formas suaves y luz envolvente.</div><div class="tags"><span class="tag">Yeseva One</span><span class="tag">Terracota · Madera</span><span class="tag">Acogedor</span></div><span class="go">Ver invitación →</span></div></a>
+<a class="card" href="Carlos%20y%20Sofia%20-%20Mediterranean.dc.html"><div class="thumb tMd"><div><div class="lab">Nos casamos</div><div class="nm">Carlos &amp; Sofía</div></div></div><div class="cb"><div class="cno">Estilo 06</div><div class="ct br">Mediterranean</div><div class="cd">Frescura y amplitud: blanco, piedra clara y un azul sereno. Minimalismo luminoso.</div><div class="tags"><span class="tag">Instrument Serif</span><span class="tag">Blanco · Azur</span><span class="tag">Luminoso</span></div><span class="go">Ver invitación →</span></div></a>
+<a class="card" href="Carlos%20y%20Sofia%20-%20Botanical.dc.html"><div class="thumb tBt"><div><div class="lab">Nos casamos</div><div class="nm">Carlos &amp; Sofía</div></div></div><div class="cb"><div class="cno">Estilo 07</div><div class="ct br">Botanical</div><div class="cd">Jardín botánico elegante: formas orgánicas, cristal y verdes refinados.</div><div class="tags"><span class="tag">Italiana</span><span class="tag">Salvia · Blush</span><span class="tag">Orgánico</span></div><span class="go">Ver invitación →</span></div></a>
+<a class="card" href="Carlos%20y%20Sofia%20-%20Luxury%20Hotel.dc.html"><div class="thumb tLx"><div><div class="lab">Nos casamos</div><div class="nm">Carlos &amp; Sofía</div></div></div><div class="cb"><div class="cno">Estilo 08</div><div class="ct br">Luxury Hotel</div><div class="cd">Glamour discreto de gran hotel: mármol, oro fino y precisión clásica.</div><div class="tags"><span class="tag">Bodoni Moda</span><span class="tag">Marfil · Oro</span><span class="tag">Premium</span></div><span class="go">Ver invitación →</span></div></a></div>
+<div class="note"><img src="uploads/katmusic_logo_white_hi.png" alt="Kat Music" style="height:68px;opacity:.8"><span>Diseñado y producido por Kat Music. Contenido de demostración.</span><a class="reslink" href="https://www.katmusic.es" target="_blank" rel="noopener">Más información →</a></div>
+</div></div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  renderVals(){ return { noop:(e)=>{e.preventDefault();} }; }
+}
+</script>
+</body>
+</html>

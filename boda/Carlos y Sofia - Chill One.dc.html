@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet data-dc-atomics><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&family=Familjen+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet"><style>
+*{box-sizing:border-box}
+.ch{--bg:#16110F;--bg2:#1E1714;--card:#241B16;--paper:#F0EADF;--mut:#A99C8E;--acc:#E0A24A;--acc2:#F0C57E;--soft:rgba(224,162,74,.14);--line:rgba(240,234,223,.12);--kat:#9B2230;--navbg:rgba(22,17,15,.86);background:var(--bg);color:var(--paper);font-family:'Familjen Grotesk',sans-serif;line-height:1.65;min-height:100vh;overflow-x:hidden;-webkit-font-smoothing:antialiased;padding-top:96px}
+.br{font-family:'Bricolage Grotesque',sans-serif}
+.acc{color:var(--acc)}
+.lc{text-transform:lowercase}
+.lab{font-family:'Familjen Grotesk',sans-serif;font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:11px;color:var(--acc)}
+.wrap{max-width:1140px;margin:0 auto;padding:0 40px}
+.nav{position:fixed;top:0;left:0;right:0;z-index:40;padding-top:16px}
+.navin{height:70px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.nav .navin{background:var(--card);border:1px solid var(--line);box-shadow:0 16px 36px -16px rgba(0,0,0,.4);border-radius:22px;padding:0 26px}
+.logo{font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:19px;letter-spacing:-.02em;cursor:pointer;background:none;border:none;color:var(--paper);text-transform:lowercase}
+.logo b{color:var(--acc);font-weight:600}
+.navr{display:flex;align-items:center;gap:14px}
+.navlinks{display:flex;gap:4px}
+.nlk{font-family:'Familjen Grotesk',sans-serif;font-weight:500;font-size:13.5px;color:var(--mut);cursor:pointer;background:none;border:none;padding:9px 15px;border-radius:999px;text-transform:lowercase;transition:.2s}
+.nlk:hover{color:var(--paper)}
+.nlk.on{background:var(--soft);color:var(--acc)}
+.backsel{font-family:'Familjen Grotesk',sans-serif;font-weight:500;font-size:12.5px;color:var(--mut);text-decoration:none;border:1px solid var(--line);padding:8px 15px;border-radius:999px;white-space:nowrap;display:inline-flex;align-items:center;gap:7px;transition:.2s}
+.backsel:hover{color:var(--paper);border-color:rgba(240,234,223,.32)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:'Familjen Grotesk',sans-serif;font-weight:600;font-size:15px;padding:15px 28px;background:var(--acc);color:#1B130A;border:none;border-radius:999px;cursor:pointer;transition:.2s}
+.btn:hover{background:var(--acc2)}
+.btn.ghost{background:none;color:var(--paper);border:1px solid var(--line)}
+.btn.ghost:hover{border-color:var(--acc);color:var(--acc)}
+.hero{padding:64px 0 0}
+.herogrid{display:grid;grid-template-columns:1.04fr .96fr;gap:54px;align-items:center}
+.hello{display:inline-flex;align-items:center;gap:10px;background:var(--soft);color:var(--acc);font-weight:600;font-size:13px;padding:8px 16px;border-radius:999px}
+.hh{font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:clamp(52px,8.4vw,118px);line-height:.9;letter-spacing:-.035em;margin:24px 0 0;text-transform:lowercase}
+.hh .amp{color:var(--acc);font-weight:600}
+.herolede{font-size:18px;color:var(--mut);max-width:40ch;margin:26px 0 30px;line-height:1.6}
+.herocta{display:flex;gap:12px;flex-wrap:wrap}
+.heroimg{aspect-ratio:4/4.5;background-size:cover;background-position:center;border-radius:28px}
+.pills{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+.pill{display:flex;flex-direction:column;gap:3px;background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:14px 20px;min-width:140px}
+.pill span{font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
+.pill b{font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:17px;letter-spacing:-.01em}
+.strip{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:64px}
+.strip div{aspect-ratio:5/4;background-size:cover;background-position:center;border-radius:22px}
+.sec{padding:100px 0}
+.sechead{max-width:660px;margin:0 0 52px}
+.sechead h2{font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:clamp(38px,5.4vw,68px);line-height:.96;letter-spacing:-.035em;margin:16px 0 0;text-transform:lowercase}
+.sechead p{color:var(--mut);font-size:16.5px;margin:18px 0 0;max-width:48ch}
+.story{display:flex;flex-direction:column;gap:20px}
+.scard{display:grid;grid-template-columns:.85fr 1.15fr;gap:0;background:var(--bg2);border:1px solid var(--line);border-radius:26px;overflow:hidden}
+.scard.rev{grid-template-columns:1.15fr .85fr}
+.simg{background-size:cover;background-position:center;min-height:260px}
+.sbody{padding:38px 40px;display:flex;flex-direction:column;justify-content:center}
+.syear{display:inline-flex;align-items:center;gap:10px;font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:15px;color:var(--acc)}
+.syear:before{content:'';width:22px;height:2px;background:var(--acc)}
+.stitle{font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:26px;letter-spacing:-.02em;margin:14px 0 10px;text-transform:lowercase}
+.stext{color:var(--mut);font-size:15.5px;max-width:46ch}
+.itin{display:flex;flex-direction:column;gap:12px}
+.itrow{display:grid;grid-template-columns:104px 1fr auto;gap:24px;align-items:center;background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:20px 26px;transition:.2s}
+.itrow:hover{border-color:rgba(224,162,74,.4);background:var(--card)}
+.ittime{font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:25px;color:var(--acc);letter-spacing:-.02em}
+.itname{font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:18px;letter-spacing:-.01em;text-transform:lowercase}
+.itd{color:var(--mut);font-size:14px;margin-top:2px}
+.itplace{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--mut);text-align:right}
+.venues{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:54px}
+.ven{background:var(--bg2);border:1px solid var(--line);border-radius:22px;overflow:hidden}
+.venimg{aspect-ratio:4/3;background-size:cover;background-position:center}
+.venb{padding:24px 24px 28px}
+.venk{display:inline-block;font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:10px;color:var(--acc);background:var(--soft);padding:5px 11px;border-radius:999px}
+.vent{font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:21px;margin:14px 0 9px;letter-spacing:-.01em;text-transform:lowercase}
+.venl{color:var(--mut);font-size:14px}
+.infogrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:60px}
+.infoc{background:var(--bg2);border:1px solid var(--line);border-radius:20px;padding:26px 26px}
+.infoc .br{display:block;font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:18px;margin:12px 0 8px;letter-spacing:-.01em;text-transform:lowercase}
+.infoc p{color:var(--mut);font-size:14px}
+.rsvp{display:grid;grid-template-columns:.92fr 1.08fr;background:var(--bg2);border:1px solid var(--line);border-radius:28px;overflow:hidden}
+.rsvpimg{background-size:cover;background-position:center;min-height:560px}
+.rsvpf{padding:46px 46px}
+.field{margin-bottom:20px}
+.field label{display:block;font-weight:600;letter-spacing:.04em;font-size:13px;color:var(--paper);margin-bottom:8px;text-transform:lowercase}
+.field input,.field textarea,.field select{width:100%;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:13px 15px;font-family:'Familjen Grotesk',sans-serif;font-size:15px;color:var(--paper);outline:none;transition:.2s}
+.field input::placeholder,.field textarea::placeholder{color:rgba(169,156,142,.7)}
+.field input:focus,.field textarea:focus,.field select:focus{border-color:var(--acc)}
+.field select option{background:var(--bg2)}
+.field textarea{resize:none;min-height:64px}
+.seg{display:flex;gap:10px}
+.segb{flex:1;text-align:center;padding:14px;border:1px solid var(--line);border-radius:14px;font-family:'Familjen Grotesk',sans-serif;font-weight:600;font-size:14px;color:var(--mut);cursor:pointer;background:var(--bg);transition:.2s}
+.segb.on{background:var(--acc);color:#1B130A;border-color:var(--acc)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.sent{padding:70px 24px;text-align:center}
+.foot{--bg2:#1E1714;--line:rgba(240,234,223,.12);--mut:#A99C8E;--paper:#F0EADF;--acc:#E0A24A;--kat:#9B2230;background:var(--bg2);border-top:1px solid var(--line);padding:78px 0 0;margin-top:0}
+.footgrid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:42px;padding-bottom:50px;border-bottom:1px solid var(--line)}
+.foot .hh{font-size:clamp(40px,6vw,76px)}
+.footh{font-weight:600;letter-spacing:.1em;text-transform:uppercase;font-size:11px;color:var(--mut);margin-bottom:15px}
+.footp{color:var(--paper);opacity:.82;font-size:14.5px;line-height:1.9}
+.reseller{display:flex;align-items:center;justify-content:space-between;padding:22px 0 30px;flex-wrap:wrap;gap:14px}
+.reslo{display:flex;align-items:center;gap:12px}
+.reslo img{height:88px;width:auto;opacity:.9}
+.restx{font-size:12px;color:var(--mut)}
+.reslink{font-weight:600;font-size:12px;color:var(--paper);opacity:.7;text-decoration:none;border-bottom:1px solid var(--kat);padding-bottom:2px}
+.ch.t-crema{--bg:#F2ECE1;--bg2:#EAE2D3;--card:#F6F0E6;--paper:#1E1813;--mut:#6E6457;--acc:#C8832E;--acc2:#A86A1E;--soft:rgba(200,131,46,.14);--line:rgba(30,24,19,.14);--navbg:rgba(242,236,225,.86)}
+.ch.t-bosque{--bg:#121613;--bg2:#19201B;--card:#1E261F;--paper:#ECEFE6;--mut:#97A394;--acc:#8FB46A;--acc2:#B6D293;--soft:rgba(143,180,106,.15);--line:rgba(236,239,230,.12);--navbg:rgba(18,22,19,.86)}
+.ch.t-lavanda{--bg:#141220;--bg2:#1B1830;--card:#201C38;--paper:#ECE9F2;--mut:#9A93AC;--acc:#A99BE8;--acc2:#C7BDF5;--soft:rgba(169,155,232,.16);--line:rgba(236,233,242,.12);--navbg:rgba(20,18,32,.86)}
+.cdlabel{font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:11px;color:var(--acc);margin-top:24px}
+.countdown{display:flex;gap:12px;margin-top:14px}
+.cditem{flex:1;text-align:center;background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:12px 6px;min-width:64px}
+.cditem b{display:block;font-family:'Bricolage Grotesque',sans-serif;font-size:76px;font-weight:800;color:var(--acc);letter-spacing:-.03em;line-height:1}
+.cditem span{display:block;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--mut);margin-top:6px}
+.giftgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.giftc{background:var(--bg2);border:1px solid var(--line);border-radius:22px;padding:32px 28px;text-align:center;display:flex;flex-direction:column;align-items:center}
+.giftc .br{display:block;font-size:20px;font-weight:700;margin:12px 0 10px;letter-spacing:-.01em;text-transform:lowercase}
+.giftc p{color:var(--mut);font-size:14px;line-height:1.7;margin-bottom:18px}
+.ibanbox{display:flex;align-items:center;justify-content:space-between;gap:14px;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:14px 18px;font-size:13.5px;width:100%}
+.copyb{font-weight:600;font-size:12px;color:var(--acc);background:none;border:none;cursor:pointer;white-space:nowrap;text-transform:lowercase}
+.albumgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.albumc{aspect-ratio:1;background-size:cover;background-position:center;border-radius:18px}
+.albumadd{aspect-ratio:1;border:1px dashed var(--line);border-radius:18px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;cursor:pointer;background:none;color:var(--mut);font-weight:600;font-size:11px;text-transform:lowercase;transition:.2s}
+.albumadd:hover{border-color:var(--acc);color:var(--acc)}
+.albumadd span:first-child{font-family:'Bricolage Grotesque',sans-serif;font-size:24px;color:var(--acc)}
+.tsw{position:fixed;right:18px;bottom:18px;z-index:50;display:flex;align-items:center;gap:9px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 13px;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.tswl{font-family:'Familjen Grotesk',sans-serif;font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:9px;color:var(--mut)}
+.tdot{width:21px;height:21px;border-radius:50%;border:1px solid var(--line);cursor:pointer;padding:0}
+.tdot.on{box-shadow:0 0 0 2px var(--card),0 0 0 4px var(--acc)}
+.pathline{position:absolute;top:0;bottom:0;width:40px;opacity:.45;pointer-events:none;z-index:0;background:var(--acc);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='240' viewBox='0 0 40 240'%3E%3Cpath d='M20 0 Q36 60 20 120 Q4 180 20 240' fill='none' stroke='%23000' stroke-width='2.4'/%3E%3C/svg%3E") center 0 / 40px 240px repeat-y;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='240' viewBox='0 0 40 240'%3E%3Cpath d='M20 0 Q36 60 20 120 Q4 180 20 240' fill='none' stroke='%23000' stroke-width='2.4'/%3E%3C/svg%3E") center 0 / 40px 240px repeat-y;animation:flowy 18s linear infinite}
+.story{position:relative}
+.story .pathline{left:-34px}
+.story .scard{position:relative;z-index:1}
+.itin{position:relative}
+.itin .pathline{left:-34px}
+.itin .itrow{position:relative;z-index:1}
+@keyframes flowy{0%{-webkit-mask-position:center 0;mask-position:center 0}100%{-webkit-mask-position:center 240px;mask-position:center 240px}}
+.pg{display:none}.pg.on{display:block}
+@media(max-width:900px){.navlinks{display:none}.herogrid{grid-template-columns:1fr}.heroimg{aspect-ratio:16/12}.strip,.venues,.infogrid,.footgrid,.giftgrid{grid-template-columns:1fr}.scard,.scard.rev{grid-template-columns:1fr}.rsvp{grid-template-columns:1fr}.rsvpimg{min-height:240px}.itrow{grid-template-columns:84px 1fr}.itplace{display:none}.row2{grid-template-columns:1fr}.albumgrid{grid-template-columns:repeat(2,1fr)}.countdown{flex-wrap:wrap}}
+</style></helmet><div class="ch {{ themeClass }}"><div class="tsw"><span class="tswl">Tema</span><button class="tdot {{ tAmbar }}" onClick="{{ setAmbar }}" style="background:linear-gradient(135deg,#16110F 50%,#E0A24A 50%)"></button><button class="tdot {{ tCrema }}" onClick="{{ setCrema }}" style="background:linear-gradient(135deg,#EAE2D3 50%,#C8832E 50%)"></button><button class="tdot {{ tBosque }}" onClick="{{ setBosque }}" style="background:linear-gradient(135deg,#121613 50%,#8FB46A 50%)"></button><button class="tdot {{ tLavanda }}" onClick="{{ setLavanda }}" style="background:linear-gradient(135deg,#141220 50%,#A99BE8 50%)"></button></div><div class="nav"><div class="wrap navin"><button class="logo" onClick="{{ goInicio }}">carlos <b>&amp;</b> sofía</button><div class="navr"><div class="navlinks"><button class="nlk {{ kInicio }}" onClick="{{ goInicio }}">inicio</button><button class="nlk {{ kHistoria }}" onClick="{{ goHistoria }}">historia</button><button class="nlk {{ kCeleb }}" onClick="{{ goCeleb }}">celebración</button><button class="nlk {{ kAsist }}" onClick="{{ goAsist }}">confirmar</button><button class="nlk {{ kRegalos }}" onClick="{{ goRegalos }}">regalos</button><button class="nlk {{ kAlbum }}" onClick="{{ goAlbum }}">álbum</button></div><a class="backsel" href="Showcase%20Kat%20Music.dc.html">↩ Volver al selector</a></div></div></div>
+
+<div class="pg {{ kInicio }}"><div class="hero"><div class="wrap"><div class="herogrid"><div><span class="hello">✦ nos casamos · 12.09.2026</span><h1 class="hh br">carlos <span class="amp">&amp;</span> sofía</h1><p class="herolede">Sin prisa, sin protocolo. Una tarde larga entre amigos, buena música y el ambiente del casco antiguo. Nos encantaría que te dejaras caer.</p><div class="herocta"><button class="btn" onClick="{{ goAsist }}">Confirmar asistencia</button><button class="btn ghost" onClick="{{ goCeleb }}">Ver el plan</button></div><div class="pills"><div class="pill"><span>Cuándo</span><b>Sáb · 12 Sep</b></div><div class="pill"><span>Dónde</span><b>Real Círculo de la Amistad</b></div><div class="pill"><span>Código</span><b>Relajado, con estilo</b></div></div><div class="cdlabel">faltan para el gran día</div><div class="countdown"><div class="cditem"><b>{{ cdDays }}</b><span>días</span></div><div class="cditem"><b>{{ cdHours }}</b><span>horas</span></div><div class="cditem"><b>{{ cdMins }}</b><span>min</span></div><div class="cditem"><b>{{ cdSecs }}</b><span>seg</span></div></div></div><div class="heroimg" style="background-image:url('https://images.unsplash.com/photo-1591604466107-ec97de577aff?auto=format&amp;fit=crop&amp;w=1100&amp;q=80')"></div></div><div class="strip"><div style="background-image:url('https://images.unsplash.com/photo-1464047736614-af63643285bf?auto=format&amp;fit=crop&amp;w=800&amp;q=80')"></div><div style="background-image:url('https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?auto=format&amp;fit=crop&amp;w=800&amp;q=80')"></div><div style="background-image:url('https://images.unsplash.com/photo-1606216794074-735e91aa2c92?auto=format&amp;fit=crop&amp;w=800&amp;q=80')"></div></div></div></div></div>
+
+<div class="pg {{ kHistoria }}"><div class="sec"><div class="wrap"><div class="sechead"><span class="lab">nuestra historia</span><h2 class="br">nueve años,<br/>sin pausa</h2><p>Ni grandes discursos ni fechas redondas. Solo cinco momentos que lo cuentan casi todo.</p></div><div class="story"><span class="pathline"></span><sc-for list="{{ story }}" as="s" hint-placeholder-count="5"><div class="scard {{ s.rev }}"><sc-if value="{{ s.imgLeft }}" hint-placeholder-val="{{ true }}"><div class="simg" style="background-image:{{ s.bg }}"></div><div class="sbody"><span class="syear br">{{ s.year }}</span><div class="stitle br">{{ s.title }}</div><div class="stext">{{ s.text }}</div></div></sc-if><sc-if value="{{ s.imgRight }}"><div class="sbody"><span class="syear br">{{ s.year }}</span><div class="stitle br">{{ s.title }}</div><div class="stext">{{ s.text }}</div></div><div class="simg" style="background-image:{{ s.bg }}"></div></sc-if></div></sc-for></div></div></div></div>
+
+<div class="pg {{ kCeleb }}"><div class="sec"><div class="wrap"><div class="sechead"><span class="lab">la celebración</span><h2 class="br">el plan,<br/>sin estrés</h2><p>Te recogemos, te damos de comer y te devolvemos de madrugada. Tú solo trae ganas de bailar.</p></div><div class="itin"><span class="pathline"></span><sc-for list="{{ itinerary }}" as="i" hint-placeholder-count="6"><div class="itrow"><div class="ittime br">{{ i.time }}</div><div><div class="itname br">{{ i.name }}</div><div class="itd">{{ i.desc }}</div></div><div class="itplace">{{ i.place }}</div></div></sc-for></div><div class="venues"><div class="ven"><div class="venimg" style="background-image:url('https://images.unsplash.com/photo-1469371670807-013ccf25f16a?auto=format&amp;fit=crop&amp;w=800&amp;q=80')"></div><div class="venb"><span class="venk">Ceremonia</span><div class="vent br">patio del círculo</div><div class="venl">17:30 h · Ceremonia civil en el patio del Círculo y sin corbatas obligatorias.</div></div></div><div class="ven"><div class="venimg" style="background-image:url('https://images.unsplash.com/photo-1464047736614-af63643285bf?auto=format&amp;fit=crop&amp;w=800&amp;q=80')"></div><div class="venb"><span class="venk">Cóctel</span><div class="vent br">galería del círculo</div><div class="venl">18:30 h · Vermut, picoteo y música tranquila bajo las guirnaldas de luz.</div></div></div><div class="ven"><div class="venimg" style="background-image:url('https://images.unsplash.com/photo-1502635385003-ee1e6a1a742d?auto=format&amp;fit=crop&amp;w=800&amp;q=80')"></div><div class="venb"><span class="venk">Banquete y fiesta</span><div class="vent br">salón liceo</div><div class="venl">20:30 h · Cena, brindis y baile con DJ hasta las 04:00. Sin prisa por irse.</div></div></div></div><div class="infogrid"><div class="infoc"><span class="lab">transporte</span><span class="br">autobús incluido</span><p>Salida 16:30 desde Plaza de las Tendillas. Vueltas a las 02:00 y 04:00.</p></div><div class="infoc"><span class="lab">vestimenta</span><span class="br">relajado, con estilo</span><p>Cómodo pero arreglado. Evita el blanco y el rojo, y deja los tacones de aguja en casa.</p></div><div class="infoc"><span class="lab">peques</span><span class="br">rincón infantil</span><p>Con monitores y su propia cena. Avísanos al confirmar y les guardamos sitio.</p></div></div></div></div></div>
+
+<div class="pg {{ kAsist }}"><div class="sec"><div class="wrap"><div class="sechead"><span class="lab">confirmar</span><h2 class="br">dinos que<br/>te apuntas</h2><p>Tienes hasta el 1 de agosto de 2026. Te lleva menos de un minuto, prometido.</p></div><div class="rsvp"><div class="rsvpimg" style="background-image:url('https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?auto=format&amp;fit=crop&amp;w=1000&amp;q=80')"></div><div class="rsvpf"><sc-if value="{{ notSent }}" hint-placeholder-val="{{ true }}"><div class="field"><label>nombre y apellidos</label><input placeholder="Tu nombre completo"/></div><div class="field"><label>¿te vienes?</label><div class="seg"><button class="segb {{ yesK }}" onClick="{{ setYes }}">Allí estaré</button><button class="segb {{ noK }}" onClick="{{ setNo }}">No podré</button></div></div><div class="row2"><div class="field"><label>acompañantes</label><input type="number" min="0" placeholder="0"/></div><div class="field"><label>menú</label><select><option>Sin restricciones</option><option>Vegetariano</option><option>Vegano</option><option>Sin gluten</option></select></div></div><div class="field"><label>alergias o notas</label><textarea placeholder="Lo que debamos saber"></textarea></div><div class="field"><label>una canción para la pista</label><input placeholder="La que no puede faltar"/></div><button class="btn" style="width:100%;justify-content:center" onClick="{{ send }}">Enviar confirmación</button></sc-if><sc-if value="{{ sent }}"><div class="sent"><span class="lab">recibido</span><div class="br" style="font-size:42px;font-weight:700;letter-spacing:-.03em;margin:14px 0 10px;text-transform:lowercase">¡nos vemos!</div><p style="color:var(--mut)">Tu confirmación está guardada. El 12 de septiembre te esperamos con la copa lista.</p></div></sc-if></div></div><div class="infogrid"><div class="infoc"><span class="lab">alojamiento</span><span class="br">hotel balcón de córdoba</span><p>Tarifa especial con el código BODACYS, a 6 minutos del Círculo.</p></div><div class="infoc"><span class="lab">regalos</span><span class="br">tu presencia</span><p>Y si te apetece un detalle: ES12 3456 7890 1234 5678 9012.</p></div><div class="infoc"><span class="lab">contacto</span><span class="br">hablamos</span><p>hola@carlosysofia.es · +34 600 123 456 · #CarlosySofia2026</p></div></div></div></div></div>
+
+<div class="pg {{ kRegalos }}"><div class="sec"><div class="wrap"><div class="sechead"><span class="lab">con todo nuestro cariño</span><h2 class="br">vuestro<br/>regalo</h2><p>Vuestra presencia es el mejor regalo. Si además queréis ayudarnos a empezar esta nueva etapa, aquí tenéis algunas opciones.</p></div><div class="giftgrid"><div class="giftc"><span class="lab">opción 1</span><span class="br">transferencia bancaria</span><p>Para quien prefiera un gesto directo, esta es la cuenta de la luna de miel.</p><div class="ibanbox"><span>ES12 3456 7890 1234 5678 9012</span><button class="copyb" onClick="{{ copyIban }}">{{ copyLabel }}</button></div></div><div class="giftc"><span class="lab">opción 2</span><span class="br">luna de miel</span><p>Nos vamos a recorrer la costa amalfitana. Podéis contribuir a una cena, una excursión o una noche de hotel.</p><button class="btn" onClick="{{ noop }}">ver experiencias</button></div><div class="giftc"><span class="lab">opción 3</span><span class="br">lista de bodas</span><p>También tenemos una lista abierta en El Corte Inglés, por si lo preferís.</p><button class="btn" onClick="{{ noop }}">ver lista</button></div><div class="giftc"><span class="lab">opción 4</span><span class="br">un detalle con historia</span><p>Si prefieres algo más personal, cualquier detalle hecho a mano nos hará mucha ilusión.</p></div></div></div></div></div>
+
+<div class="pg {{ kAlbum }}"><div class="sec"><div class="wrap"><div class="sechead"><span class="lab">vuestras fotos, al momento</span><h2 class="br">álbum de<br/>la boda</h2><p>Sube tus fotos del día y se suman aquí mismo, en tu propio navegador — sin esperas.</p></div><div class="albumgrid"><button class="albumadd" onClick="{{ pickPhoto }}"><span>+</span><span>añadir foto</span></button><sc-for list="{{ photos }}" as="p" hint-placeholder-count="7"><div class="albumc" style="background-image:{{ p.bg }}"></div></sc-for></div><input type="file" accept="image/*" multiple style="display:none" ref="{{ fileInputRef }}" onChange="{{ onFiles }}"/></div></div></div>
+
+<div class="foot"><div class="wrap"><div class="footgrid"><div><h3 class="hh br">carlos <span class="amp">&amp;</span> sofía</h3></div><div><div class="footh">la cita</div><p class="footp">Sáb 12 Sep 2026 · 17:30 h<br/>Real Círculo de la Amistad<br/>Córdoba</p></div><div><div class="footh">contacto</div><p class="footp">hola@carlosysofia.es<br/>+34 600 123 456<br/>#CarlosySofia2026</p></div></div><div class="reseller"><div class="reslo"><img src="uploads/katmusic_logo_white_hi.png" alt="Kat Music"/><span class="restx">Invitación digital creada con Kat Music</span></div><a class="reslink" href="https://www.katmusic.es" target="_blank" rel="noopener">Más información →</a></div></div></div></div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { page:'inicio', going:'yes', sent:false, theme:'ambar', now:Date.now(), copied:false, photos:[] };
+  fileInputRef = React.createRef();
+  go(p){ this.setState({page:p}); try{window.scrollTo(0,0);}catch(e){} }
+  componentDidMount(){
+    this._tick = setInterval(()=>this.setState({now:Date.now()}), 1000);
+    try{
+      const saved = JSON.parse(localStorage.getItem('cys-album-photos')||'[]');
+      if(saved.length) this.setState({photos:saved});
+    }catch(e){}
+  }
+  componentWillUnmount(){ clearInterval(this._tick); }
+  copyIban(){
+    try{ navigator.clipboard.writeText('ES12 3456 7890 1234 5678 9012'); }catch(e){}
+    this.setState({copied:true});
+    setTimeout(()=>this.setState({copied:false}), 2000);
+  }
+  pickPhoto(){ if(this.fileInputRef.current) this.fileInputRef.current.click(); }
+  onFiles(e){
+    const files = Array.from(e.target.files||[]);
+    files.forEach(f=>{
+      const reader = new FileReader();
+      reader.onload = ()=>{
+        this.setState(s=>{
+          const photos = [{bg:`url('${reader.result}')`}, ...s.photos];
+          try{ localStorage.setItem('cys-album-photos', JSON.stringify(photos)); }catch(err){}
+          return {photos};
+        });
+      };
+      reader.readAsDataURL(f);
+    });
+    e.target.value='';
+  }
+  renderVals(){
+    const U='https://images.unsplash.com/photo-';
+    const Q='?auto=format&fit=crop&w=1000&q=80';
+    const img=id=>`url('${U}${id}${Q}')`;
+    const raw=[
+      {year:'2017',title:'un concierto en malasaña',text:'Coincidieron en primera fila. Él desafinaba; ella se rió. Empezó todo.',bg:'1606216794074-735e91aa2c92'},
+      {year:'2019',title:'lisboa, primer viaje',text:'Tres días, un mapa arrugado y la certeza de que viajar juntos era lo fácil.',bg:'1469371670807-013ccf25f16a'},
+      {year:'2021',title:'las llaves de casa',text:'Un piso pequeño, demasiadas plantas y la mejor de las rutinas.',bg:'1546032996-6dfacbacbf3f'},
+      {year:'2024',title:'la pregunta, al amanecer',text:'En la playa, frente al mar. Dijo que sí antes de que él terminara.',bg:'1591604466107-ec97de577aff'},
+      {year:'2026',title:'el sí definitivo',text:'Y aquí estamos, contándotelo para que no te lo pierdas.',bg:'1465495976277-4387d4b0b4c6'}
+    ];
+    const story=raw.map((s,idx)=>{const left=idx%2===0;return {...s,bg:img(s.bg),imgLeft:left,imgRight:!left,rev:left?'':'rev'};});
+    const itinerary=[
+      {time:'16:30',name:'salida del autobús',desc:'Punto de encuentro en Plaza de las Tendillas.',place:'Córdoba centro'},
+      {time:'17:30',name:'ceremonia civil',desc:'Bajo los arcos del patio columnado.',place:'Patio del Círculo'},
+      {time:'18:30',name:'cóctel de bienvenida',desc:'Vermut, picoteo y música tranquila.',place:'Galería'},
+      {time:'20:30',name:'cena',desc:'Menú de temporada y los brindis de rigor.',place:'Salón Liceo'},
+      {time:'23:00',name:'apertura de baile',desc:'Empieza la fiesta. DJ y barra libre.',place:'Salón Liceo'},
+      {time:'04:00',name:'fin de fiesta',desc:'Último autobús de vuelta al centro.',place:'Círculo de la Amistad'}
+    ];
+    const T=this.state.theme;
+    const tc={ambar:'',crema:'t-crema',bosque:'t-bosque',lavanda:'t-lavanda'};
+    const target = new Date('2026-09-12T17:30:00').getTime();
+    const diff = Math.max(0, target - this.state.now);
+    const pad = n=>String(n).padStart(2,'0');
+    const cdDays = Math.floor(diff/86400000);
+    const cdHours = pad(Math.floor(diff/3600000)%24);
+    const cdMins = pad(Math.floor(diff/60000)%60);
+    const cdSecs = pad(Math.floor(diff/1000)%60);
+    const samplePhotos = [
+      {bg:img('1464047736614-af63643285bf')},
+      {bg:img('1519671482749-fd09be7ccebf')},
+      {bg:img('1606216794074-735e91aa2c92')}
+    ];
+    const photos = [...this.state.photos, ...samplePhotos];
+    return {
+      story, itinerary, photos,
+      fileInputRef:this.fileInputRef,
+      pickPhoto:()=>this.pickPhoto(),
+      onFiles:(e)=>this.onFiles(e),
+      copyIban:()=>this.copyIban(),
+      copyLabel:this.state.copied?'copiado':'copiar',
+      cdDays, cdHours, cdMins, cdSecs,
+      kRegalos:this.state.page==='regalos'?'on':'',
+      kAlbum:this.state.page==='album'?'on':'',
+      goRegalos:()=>this.go('regalos'), goAlbum:()=>this.go('album'),
+      themeClass:tc[T]||'',
+      tAmbar:T==='ambar'?'on':'', tCrema:T==='crema'?'on':'', tBosque:T==='bosque'?'on':'', tLavanda:T==='lavanda'?'on':'',
+      setAmbar:()=>this.setState({theme:'ambar'}), setCrema:()=>this.setState({theme:'crema'}),
+      setBosque:()=>this.setState({theme:'bosque'}), setLavanda:()=>this.setState({theme:'lavanda'}),
+      kInicio:this.state.page==='inicio'?'on':'',
+      kHistoria:this.state.page==='historia'?'on':'',
+      kCeleb:this.state.page==='celeb'?'on':'',
+      kAsist:this.state.page==='asist'?'on':'',
+      goInicio:()=>this.go('inicio'), goHistoria:()=>this.go('historia'),
+      goCeleb:()=>this.go('celeb'), goAsist:()=>this.go('asist'),
+      yesK:this.state.going==='yes'?'on':'', noK:this.state.going==='no'?'on':'',
+      setYes:()=>this.setState({going:'yes'}), setNo:()=>this.setState({going:'no'}),
+      sent:this.state.sent, notSent:!this.state.sent,
+      send:()=>this.setState({sent:true}),
+      noop:(e)=>{e.preventDefault();}
+    };
+  }
+}
+</script>
+</body>
+</html>
